@@ -1,0 +1,3142 @@
+{
+ "srinagar": {
+  "slug": "srinagar",
+  "file": "/images/destinations/srinagar.webp",
+  "alt": "Srinagar, Jammu & Kashmir",
+  "title": "Dal Lake Hazratbal Srinagar",
+  "author": "Suhail Skindar Sofi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dal_Lake_Hazratbal_Srinagar.jpg"
+ },
+ "gulmarg": {
+  "slug": "gulmarg",
+  "file": "/images/destinations/gulmarg.webp",
+  "alt": "Gulmarg, Jammu & Kashmir",
+  "title": "Gulmarg gondola",
+  "author": "Arup1981",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gulmarg_gondola.JPG"
+ },
+ "pahalgam": {
+  "slug": "pahalgam",
+  "file": "/images/destinations/pahalgam.webp",
+  "alt": "Pahalgam, Jammu & Kashmir",
+  "title": "LiddarRiverJhelum",
+  "author": "Unknown",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:LiddarRiverJhelum.jpeg"
+ },
+ "sonamarg": {
+  "slug": "sonamarg",
+  "file": "/images/destinations/sonamarg.webp",
+  "alt": "Sonamarg, Jammu & Kashmir",
+  "title": "Sonmarg rishav7336",
+  "author": "Wikiditot",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sonmarg_rishav7336.jpg"
+ },
+ "yusmarg": {
+  "slug": "yusmarg",
+  "file": "/images/destinations/yusmarg.webp",
+  "alt": "Yusmarg, Jammu & Kashmir",
+  "title": "Yousmarg",
+  "author": "Suhail Skindar Sofi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yousmarg.jpg"
+ },
+ "doodhpathri": {
+  "slug": "doodhpathri",
+  "file": "/images/destinations/doodhpathri.webp",
+  "alt": "Doodhpathri, Jammu & Kashmir",
+  "title": "A bench with scenic view Doodhpathri southwest Jammu Kashmir India",
+  "author": "Ankur P from Pune, India",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_bench_with_scenic_view_Doodhpathri_southwest_Jammu_Kashmir_India.jpg"
+ },
+ "patnitop": {
+  "slug": "patnitop",
+  "file": "/images/destinations/patnitop.webp",
+  "alt": "Patnitop, Jammu & Kashmir",
+  "title": "Patnitop hill",
+  "author": "Saroj Kumar from Bangalore, India",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patnitop_hill.jpg"
+ },
+ "jammu": {
+  "slug": "jammu",
+  "file": "/images/destinations/jammu.webp",
+  "alt": "Jammu, Jammu & Kashmir",
+  "title": "Bahu Fort 02",
+  "author": "Ashish3724",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahu_Fort_02.jpg"
+ },
+ "katra": {
+  "slug": "katra",
+  "file": "/images/destinations/katra.webp",
+  "alt": "Katra, Jammu & Kashmir",
+  "title": "Mata Vaishno Devi Mandir, Katra",
+  "author": "Lpp3535",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mata_Vaishno_Devi_Mandir,_Katra.jpg"
+ },
+ "gurez-valley": {
+  "slug": "gurez-valley",
+  "file": "/images/destinations/gurez-valley.webp",
+  "alt": "Gurez Valley, Jammu & Kashmir",
+  "title": "Habba Khatoon",
+  "author": "Zahid samoon",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Habba_Khatoon.jpg"
+ },
+ "leh": {
+  "slug": "leh",
+  "file": "/images/destinations/leh.webp",
+  "alt": "Leh, Ladakh",
+  "title": "Leh City seen from Shanti Stupa",
+  "author": "Anirvan Shukla",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leh_City_seen_from_Shanti_Stupa.JPG"
+ },
+ "nubra-valley": {
+  "slug": "nubra-valley",
+  "file": "/images/destinations/nubra-valley.webp",
+  "alt": "Nubra Valley, Ladakh",
+  "title": "5 Nubra valley",
+  "author": "Addy6697",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:5_Nubra_valley.jpg"
+ },
+ "pangong-lake": {
+  "slug": "pangong-lake",
+  "file": "/images/destinations/pangong-lake.webp",
+  "alt": "Pangong Lake, Ladakh",
+  "title": "Pangong Lake, Ladakh, India 07",
+  "author": "Geet Arts",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pangong_Lake,_Ladakh,_India_07.jpg"
+ },
+ "tso-moriri": {
+  "slug": "tso-moriri",
+  "file": "/images/destinations/tso-moriri.webp",
+  "alt": "Tso Moriri, Ladakh",
+  "title": "Tso Moriri, Ladakh (34855616204)",
+  "author": "Tanay Kibe",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tso_Moriri,_Ladakh_(34855616204).jpg"
+ },
+ "khardung-la": {
+  "slug": "khardung-la",
+  "file": "/images/destinations/khardung-la.webp",
+  "alt": "Khardung La, Ladakh",
+  "title": "Khardung La (mountain pass), Ladakh, North India",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khardung_La_(mountain_pass),_Ladakh,_North_India.jpg"
+ },
+ "magnetic-hill": {
+  "slug": "magnetic-hill",
+  "file": "/images/destinations/magnetic-hill.webp",
+  "alt": "Magnetic Hill, Ladakh",
+  "title": "Magnetic Hill, Leh",
+  "author": "AKS.9955",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnetic_Hill,_Leh.jpg"
+ },
+ "lamayuru": {
+  "slug": "lamayuru",
+  "file": "/images/destinations/lamayuru.webp",
+  "alt": "Lamayuru, Ladakh",
+  "title": "Lamayuru Monastery, Ladakh, India",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamayuru_Monastery,_Ladakh,_India.jpg"
+ },
+ "alchi": {
+  "slug": "alchi",
+  "file": "/images/destinations/alchi.webp",
+  "alt": "Alchi, Ladakh",
+  "title": "Alchi",
+  "author": "Steve Hicks",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alchi.jpg"
+ },
+ "hemis": {
+  "slug": "hemis",
+  "file": "/images/destinations/hemis.webp",
+  "alt": "Hemis, Ladakh",
+  "title": "Hemis Monastery 02",
+  "author": "Bernard Gagnon Canon EOS REBEL T4i",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hemis_Monastery_02.jpg"
+ },
+ "hanle": {
+  "slug": "hanle",
+  "file": "/images/destinations/hanle.webp",
+  "alt": "Hanle, Ladakh",
+  "title": "Whitewashed House Against Snow-Capped Mountains in Hanle, Ladakh",
+  "author": "DiluteOxygen",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Whitewashed_House_Against_Snow-Capped_Mountains_in_Hanle,_Ladakh.jpg"
+ },
+ "shimla": {
+  "slug": "shimla",
+  "file": "/images/destinations/shimla.webp",
+  "alt": "Shimla, Himachal Pradesh",
+  "title": "Landscape of Shimla , Himachal Pradesh",
+  "author": "Navneet Sharma",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_of_Shimla_,_Himachal_Pradesh.jpg"
+ },
+ "manali": {
+  "slug": "manali",
+  "file": "/images/destinations/manali.webp",
+  "alt": "Manali, Himachal Pradesh",
+  "title": "Manali City",
+  "author": "Neerajsinghazm",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manali_City.jpg"
+ },
+ "dharamshala": {
+  "slug": "dharamshala",
+  "file": "/images/destinations/dharamshala.webp",
+  "alt": "Dharamshala, Himachal Pradesh",
+  "title": "Dharamshala 03 (Cropped)",
+  "author": "Amit Phulera",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dharamshala_03_(Cropped).jpg"
+ },
+ "dalhousie": {
+  "slug": "dalhousie",
+  "file": "/images/destinations/dalhousie.webp",
+  "alt": "Dalhousie, Himachal Pradesh",
+  "title": "Dalhouise 1",
+  "author": "Arkadeep Meta",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalhouise_1.jpg"
+ },
+ "kullu": {
+  "slug": "kullu",
+  "file": "/images/destinations/kullu.webp",
+  "alt": "Kullu, Himachal Pradesh",
+  "title": "Himalayas from Kullu Valley, Himachal Pradesh",
+  "author": "https://www.flickr.com/photos/dainismatisons/",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayas_from_Kullu_Valley,_Himachal_Pradesh.jpg"
+ },
+ "kasol": {
+  "slug": "kasol",
+  "file": "/images/destinations/kasol.webp",
+  "alt": "Kasol, Himachal Pradesh",
+  "title": "Kasol 2",
+  "author": "Gannu03",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kasol_2.jpg"
+ },
+ "spiti-valley": {
+  "slug": "spiti-valley",
+  "file": "/images/destinations/spiti-valley.webp",
+  "alt": "Spiti Valley, Himachal Pradesh",
+  "title": "1000 Year loop",
+  "author": "Pranav perspective",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:1000_Year_loop.jpg"
+ },
+ "kasauli": {
+  "slug": "kasauli",
+  "file": "/images/destinations/kasauli.webp",
+  "alt": "Kasauli, Himachal Pradesh",
+  "title": "Kasauli hills",
+  "author": "Vijitgrover77",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kasauli_hills.jpg"
+ },
+ "chamba": {
+  "slug": "chamba",
+  "file": "/images/destinations/chamba.webp",
+  "alt": "Chamba, Himachal Pradesh",
+  "title": "Chamba city and river Ravi, Himachal Pradesh India",
+  "author": "Ms Sarah Welch",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamba_city_and_river_Ravi,_Himachal_Pradesh_India.jpg"
+ },
+ "bir-billing": {
+  "slug": "bir-billing",
+  "file": "/images/destinations/bir-billing.webp",
+  "alt": "Bir Billing, Himachal Pradesh",
+  "title": "An aerial view of Bir, Kangra valley sights nature culture Himachal Pradesh India 2015",
+  "author": "Fredi Bach from Switzerland",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_Bir,_Kangra_valley_sights_nature_culture_Himachal_Pradesh_India_2015.jpg"
+ },
+ "nainital": {
+  "slug": "nainital",
+  "file": "/images/destinations/nainital.webp",
+  "alt": "Nainital, Uttarakhand",
+  "title": "Nainital metro",
+  "author": "Skalvanov",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nainital_metro.jpg"
+ },
+ "mussoorie": {
+  "slug": "mussoorie",
+  "file": "/images/destinations/mussoorie.webp",
+  "alt": "Mussoorie, Uttarakhand",
+  "title": "Mussoorie Snow Over Dehradun (14831297545)",
+  "author": "Paul Hamilton",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mussoorie_Snow_Over_Dehradun_(14831297545).jpg"
+ },
+ "rishikesh": {
+  "slug": "rishikesh",
+  "file": "/images/destinations/rishikesh.webp",
+  "alt": "Rishikesh, Uttarakhand",
+  "title": "Trayambakeshwar Temple VK",
+  "author": "VK1983",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trayambakeshwar_Temple_VK.jpg"
+ },
+ "haridwar": {
+  "slug": "haridwar",
+  "file": "/images/destinations/haridwar.webp",
+  "alt": "Haridwar, Uttarakhand",
+  "title": "Aarti at Har ki Pauri on Explore",
+  "author": "Ramesh Lalwani",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aarti_at_Har_ki_Pauri_on_Explore.jpg"
+ },
+ "jim-corbett": {
+  "slug": "jim-corbett",
+  "file": "/images/destinations/jim-corbett.webp",
+  "alt": "Jim Corbett, Uttarakhand",
+  "title": "Bengal-Tiger Corbett Uttarakhand Dec-2013",
+  "author": "Soumyajit Nandy",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bengal-Tiger_Corbett_Uttarakhand_Dec-2013.jpg"
+ },
+ "auli": {
+  "slug": "auli",
+  "file": "/images/destinations/auli.webp",
+  "alt": "Auli, Uttarakhand",
+  "title": "Auli Ski Resort in summer 2012",
+  "author": "Dinesh Valke from Thane, India",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Auli_Ski_Resort_in_summer_2012.jpg"
+ },
+ "kedarnath": {
+  "slug": "kedarnath",
+  "file": "/images/destinations/kedarnath.webp",
+  "alt": "Kedarnath, Uttarakhand",
+  "title": "Kedarnath Temple in Rainy season",
+  "author": "Shivam Kumar 766",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kedarnath_Temple_in_Rainy_season.jpg"
+ },
+ "badrinath": {
+  "slug": "badrinath",
+  "file": "/images/destinations/badrinath.webp",
+  "alt": "Badrinath, Uttarakhand",
+  "title": "Badrinath Temple , Uttarakhand",
+  "author": "Anubha khare",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badrinath_Temple_,_Uttarakhand.jpg"
+ },
+ "chopta": {
+  "slug": "chopta",
+  "file": "/images/destinations/chopta.webp",
+  "alt": "Chopta, Uttarakhand",
+  "title": "Tungnath temple",
+  "author": "Varun Shiv Kapur",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tungnath_temple.jpg"
+ },
+ "ranikhet": {
+  "slug": "ranikhet",
+  "file": "/images/destinations/ranikhet.webp",
+  "alt": "Ranikhet, Uttarakhand",
+  "title": "Ranikhet Medows",
+  "author": "Phadke09",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ranikhet_Medows.jpg"
+ },
+ "agra": {
+  "slug": "agra",
+  "file": "/images/destinations/agra.webp",
+  "alt": "Agra, Uttar Pradesh",
+  "title": "Taj Mahal (Edited)",
+  "author": "Yann; edited by Jim Carter",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg"
+ },
+ "ayodhya": {
+  "slug": "ayodhya",
+  "file": "/images/destinations/ayodhya.webp",
+  "alt": "Ayodhya, Uttar Pradesh",
+  "title": "Ram Mandir, Ayodhya",
+  "author": "Narendra Modi",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ram_Mandir,_Ayodhya.png"
+ },
+ "varanasi": {
+  "slug": "varanasi",
+  "file": "/images/destinations/varanasi.webp",
+  "alt": "Varanasi, Uttar Pradesh",
+  "title": "Varanasi, India (33483934528)",
+  "author": "Ninara",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Varanasi,_India_(33483934528).jpg"
+ },
+ "mathura": {
+  "slug": "mathura",
+  "file": "/images/destinations/mathura.webp",
+  "alt": "Mathura, Uttar Pradesh",
+  "title": "Mathura Temple-Mathura-India0002",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mathura_Temple-Mathura-India0002.JPG"
+ },
+ "vrindavan": {
+  "slug": "vrindavan",
+  "file": "/images/destinations/vrindavan.webp",
+  "alt": "Vrindavan, Uttar Pradesh",
+  "title": "PremMandirSideViewFromCanteen",
+  "author": "KuwarOnline",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:PremMandirSideViewFromCanteen.jpg"
+ },
+ "prayagraj": {
+  "slug": "prayagraj",
+  "file": "/images/destinations/prayagraj.webp",
+  "alt": "Prayagraj, Uttar Pradesh",
+  "title": "NorthIndiaCircuit 250",
+  "author": "L1CENSET0K1LL at English Wikipedia",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:NorthIndiaCircuit_250.jpg"
+ },
+ "lucknow": {
+  "slug": "lucknow",
+  "file": "/images/destinations/lucknow.webp",
+  "alt": "Lucknow, Uttar Pradesh",
+  "title": "Imambara of Asaf-ud-daula",
+  "author": "Harsh13596",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Imambara_of_Asaf-ud-daula_.jpg"
+ },
+ "sarnath": {
+  "slug": "sarnath",
+  "file": "/images/destinations/sarnath.webp",
+  "alt": "Sarnath, Uttar Pradesh",
+  "title": "Group of Votive Stupas, Dhamek Stupa Complex, Varanasi",
+  "author": "SpeakingArch",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Group_of_Votive_Stupas,_Dhamek_Stupa_Complex,_Varanasi.jpg"
+ },
+ "chitrakoot": {
+  "slug": "chitrakoot",
+  "file": "/images/destinations/chitrakoot.webp",
+  "alt": "Chitrakoot, Uttar Pradesh",
+  "title": "Ramghat at chitrakoot",
+  "author": "Engshubham",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramghat_at_chitrakoot.jpg"
+ },
+ "kushinagar": {
+  "slug": "kushinagar",
+  "file": "/images/destinations/kushinagar.webp",
+  "alt": "Kushinagar, Uttar Pradesh",
+  "title": "Kushinara1",
+  "author": "myself",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kushinara1.jpg"
+ },
+ "amritsar": {
+  "slug": "amritsar",
+  "file": "/images/destinations/amritsar.webp",
+  "alt": "Amritsar, Punjab",
+  "title": "The Golden Temple of Amrithsar 7",
+  "author": "Shagil Kannur",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Golden_Temple_of_Amrithsar_7.jpg"
+ },
+ "anandpur-sahib": {
+  "slug": "anandpur-sahib",
+  "file": "/images/destinations/anandpur-sahib.webp",
+  "alt": "Anandpur Sahib, Punjab",
+  "title": "1 Sri Kesgarh Takhat Anandpur Sahib Khalsa birthplace Punjab India",
+  "author": "Ms Sarah Welch",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_Sri_Kesgarh_Takhat_Anandpur_Sahib_Khalsa_birthplace_Punjab_India.jpg"
+ },
+ "patiala": {
+  "slug": "patiala",
+  "file": "/images/destinations/patiala.webp",
+  "alt": "Patiala, Punjab",
+  "title": "Qila Mubarak, Patiala",
+  "author": "Journojp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qila_Mubarak,_Patiala.jpg"
+ },
+ "ludhiana": {
+  "slug": "ludhiana",
+  "file": "/images/destinations/ludhiana.webp",
+  "alt": "Ludhiana, Punjab",
+  "title": "Ludhiana skyline",
+  "author": "Benison P Baby",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ludhiana_skyline.jpg"
+ },
+ "kapurthala": {
+  "slug": "kapurthala",
+  "file": "/images/destinations/kapurthala.webp",
+  "alt": "Kapurthala, Punjab",
+  "title": "Kapurthala Sainik School",
+  "author": "Dr Graham Beards",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kapurthala_Sainik_School.jpg"
+ },
+ "pathankot": {
+  "slug": "pathankot",
+  "file": "/images/destinations/pathankot.webp",
+  "alt": "Pathankot, Punjab",
+  "title": "BankThein Dam lake",
+  "author": "Raghbirkhanna",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:BankThein_Dam_lake.jpg"
+ },
+ "kurukshetra": {
+  "slug": "kurukshetra",
+  "file": "/images/destinations/kurukshetra.webp",
+  "alt": "Kurukshetra, Haryana",
+  "title": "Holy pic kkr",
+  "author": "Sid Sharma5911",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holy_pic_kkr.jpg"
+ },
+ "gurugram": {
+  "slug": "gurugram",
+  "file": "/images/destinations/gurugram.webp",
+  "alt": "Gurugram, Haryana",
+  "title": "Cyber City View",
+  "author": "Tarun4u",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyber_City_View.jpg"
+ },
+ "sultanpur-national-park": {
+  "slug": "sultanpur-national-park",
+  "file": "/images/destinations/sultanpur-national-park.webp",
+  "alt": "Sultanpur National Park, Haryana",
+  "title": "Sultanpur Bird Sanctuary, Gurgaon",
+  "author": "Vishalbhatia93",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sultanpur_Bird_Sanctuary,_Gurgaon.jpg"
+ },
+ "morni-hills": {
+  "slug": "morni-hills",
+  "file": "/images/destinations/morni-hills.webp",
+  "alt": "Morni Hills, Haryana",
+  "title": "Mornihills",
+  "author": "Sid Sharma5911",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mornihills.jpg"
+ },
+ "pinjore": {
+  "slug": "pinjore",
+  "file": "/images/destinations/pinjore.webp",
+  "alt": "Pinjore, Haryana",
+  "title": "Pinjore Gardens at night",
+  "author": "Giridhar Appaji Nag Y from Bangalore, India",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinjore_Gardens_at_night.jpg"
+ },
+ "panipat": {
+  "slug": "panipat",
+  "file": "/images/destinations/panipat.webp",
+  "alt": "Panipat, Haryana",
+  "title": "Babari Maszid at Panipat",
+  "author": "DRBHAMRA",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Babari_Maszid_at_Panipat.jpg"
+ },
+ "old-delhi": {
+  "slug": "old-delhi",
+  "file": "/images/destinations/old-delhi.webp",
+  "alt": "Old Delhi, Delhi",
+  "title": "Delhi fort",
+  "author": "PerSona77",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delhi_fort.jpg"
+ },
+ "new-delhi": {
+  "slug": "new-delhi",
+  "file": "/images/destinations/new-delhi.webp",
+  "alt": "New Delhi, Delhi",
+  "title": "India Gate - Delhi (37282946605)",
+  "author": "Mike_fleming from London, England",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:India_Gate_-_Delhi_(37282946605).jpg"
+ },
+ "mehrauli": {
+  "slug": "mehrauli",
+  "file": "/images/destinations/mehrauli.webp",
+  "alt": "Mehrauli, Delhi",
+  "title": "Art work on the wall of Qutb Minar Complex",
+  "author": "Syed Sajidul Islam",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Art_work_on_the_wall_of_Qutb_Minar_Complex.jpg"
+ },
+ "akshardham": {
+  "slug": "akshardham",
+  "file": "/images/destinations/akshardham.webp",
+  "alt": "Akshardham, Delhi",
+  "title": "Swaminarayan Akshardham New Delhi - Visit During WCI 2016 (1)",
+  "author": "Vinayaraj",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swaminarayan_Akshardham_New_Delhi_-_Visit_During_WCI_2016_(1).jpg"
+ },
+ "chandigarh-city": {
+  "slug": "chandigarh-city",
+  "file": "/images/destinations/chandigarh-city.webp",
+  "alt": "Chandigarh City, Chandigarh",
+  "title": "Rock Garden, Chandigarh 2",
+  "author": "Slyronit",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rock_Garden,_Chandigarh_2.jpg"
+ },
+ "jaipur": {
+  "slug": "jaipur",
+  "file": "/images/destinations/jaipur.webp",
+  "alt": "Jaipur, Rajasthan",
+  "title": "East facade Hawa Mahal Jaipur from ground level (July 2022) - img 01",
+  "author": "Chainwit.",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg"
+ },
+ "udaipur": {
+  "slug": "udaipur",
+  "file": "/images/destinations/udaipur.webp",
+  "alt": "Udaipur, Rajasthan",
+  "title": "Udaipur Lake India",
+  "author": "Uri Sittan Tripo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Udaipur_Lake_India.JPG"
+ },
+ "jaisalmer": {
+  "slug": "jaisalmer",
+  "file": "/images/destinations/jaisalmer.webp",
+  "alt": "Jaisalmer, Rajasthan",
+  "title": "Jaisalmer forteresse",
+  "author": "Gérard Janot",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaisalmer_forteresse.jpg"
+ },
+ "jodhpur": {
+  "slug": "jodhpur",
+  "file": "/images/destinations/jodhpur.webp",
+  "alt": "Jodhpur, Rajasthan",
+  "title": "Mehrangarh Fort sanhita",
+  "author": "Sanhitasinha",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mehrangarh_Fort_sanhita.jpg"
+ },
+ "pushkar": {
+  "slug": "pushkar",
+  "file": "/images/destinations/pushkar.webp",
+  "alt": "Pushkar, Rajasthan",
+  "title": "Evening lights by the Pushkar Lake, Pushkar",
+  "author": "Felipe Skroski from Wellington, New Zealand",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evening_lights_by_the_Pushkar_Lake,_Pushkar.jpg"
+ },
+ "ajmer": {
+  "slug": "ajmer",
+  "file": "/images/destinations/ajmer.webp",
+  "alt": "Ajmer, Rajasthan",
+  "title": "Dargah of Sufi saint Moinuddin Chishti Ajmer India (5)",
+  "author": "Shahnoor Habib Munmun",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dargah_of_Sufi_saint_Moinuddin_Chishti_Ajmer_India_(5).JPG"
+ },
+ "mount-abu": {
+  "slug": "mount-abu",
+  "file": "/images/destinations/mount-abu.webp",
+  "alt": "Mount Abu, Rajasthan",
+  "title": "Nakki Lake, Mount Abu, Rajasthan, 610",
+  "author": "Sanyam Bahga",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nakki_Lake,_Mount_Abu,_Rajasthan,_610.jpg"
+ },
+ "bikaner": {
+  "slug": "bikaner",
+  "file": "/images/destinations/bikaner.webp",
+  "alt": "Bikaner, Rajasthan",
+  "title": "India Bikaner Junagarh Fort",
+  "author": "user:Flicka",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:India_Bikaner_Junagarh_Fort.jpg"
+ },
+ "ranthambore": {
+  "slug": "ranthambore",
+  "file": "/images/destinations/ranthambore.webp",
+  "alt": "Ranthambore, Rajasthan",
+  "title": "Reclining Tiger, Ranthambore National Park",
+  "author": "LuisVilla",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reclining_Tiger,_Ranthambore_National_Park.JPG"
+ },
+ "chittorgarh": {
+  "slug": "chittorgarh",
+  "file": "/images/destinations/chittorgarh.webp",
+  "alt": "Chittorgarh, Rajasthan",
+  "title": "Chittorgarh fort",
+  "author": "Ssjoshi111",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chittorgarh_fort.JPG"
+ },
+ "gir-national-park": {
+  "slug": "gir-national-park",
+  "file": "/images/destinations/gir-national-park.webp",
+  "alt": "Gir National Park, Gujarat",
+  "title": "Sasan Gir, Asiatic lioness (9721061956)",
+  "author": "Arian Zwegers from Brussels, Belgium",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sasan_Gir,_Asiatic_lioness_(9721061956).jpg"
+ },
+ "somnath": {
+  "slug": "somnath",
+  "file": "/images/destinations/somnath.webp",
+  "alt": "Somnath, Gujarat",
+  "title": "Somanath mandir (cropped)",
+  "author": "B. SurajPatro1997",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Somanath_mandir_(cropped).jpg"
+ },
+ "dwarka": {
+  "slug": "dwarka",
+  "file": "/images/destinations/dwarka.webp",
+  "alt": "Dwarka, Gujarat",
+  "title": "Dwarakadheesh Temple, 2014",
+  "author": "Vishnupranay.k",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dwarakadheesh_Temple,_2014.jpg"
+ },
+ "rann-of-kutch": {
+  "slug": "rann-of-kutch",
+  "file": "/images/destinations/rann-of-kutch.webp",
+  "alt": "Rann of Kutch, Gujarat",
+  "title": "White salt desert at Rann of Kutch",
+  "author": "Prof Ranga Sai",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_salt_desert_at_Rann_of_Kutch.jpg"
+ },
+ "ahmedabad": {
+  "slug": "ahmedabad",
+  "file": "/images/destinations/ahmedabad.webp",
+  "alt": "Ahmedabad, Gujarat",
+  "title": "GANDHI ASHRAM 03",
+  "author": "Umar",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:GANDHI_ASHRAM_03.jpg"
+ },
+ "statue-of-unity": {
+  "slug": "statue-of-unity",
+  "file": "/images/destinations/statue-of-unity.webp",
+  "alt": "Statue of Unity, Gujarat",
+  "title": "Statue of Unity 2",
+  "author": "Basavaraj M",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Unity_2.jpg"
+ },
+ "vadodara": {
+  "slug": "vadodara",
+  "file": "/images/destinations/vadodara.webp",
+  "alt": "Vadodara, Gujarat",
+  "title": "Lakshmi Vilas Palace, Vadodara",
+  "author": "Birsa Murmu",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshmi_Vilas_Palace,_Vadodara.jpg"
+ },
+ "saputara": {
+  "slug": "saputara",
+  "file": "/images/destinations/saputara.webp",
+  "alt": "Saputara, Gujarat",
+  "title": "Lake Saputara",
+  "author": "Sumeet photography",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Saputara.jpg"
+ },
+ "junagadh": {
+  "slug": "junagadh",
+  "file": "/images/destinations/junagadh.webp",
+  "alt": "Junagadh, Gujarat",
+  "title": "Tomb of Mahabat Khan",
+  "author": "Bernard Gagnon",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tomb_of_Mahabat_Khan.jpg"
+ },
+ "patan": {
+  "slug": "patan",
+  "file": "/images/destinations/patan.webp",
+  "alt": "Patan, Gujarat",
+  "title": "Rani ki vav 02",
+  "author": "Bernard Gagnon",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rani_ki_vav_02.jpg"
+ },
+ "mumbai": {
+  "slug": "mumbai",
+  "file": "/images/destinations/mumbai.webp",
+  "alt": "Mumbai, Maharashtra",
+  "title": "Panoramic view of Taj Palace Hotel and Taj Tower with the iconic Gateway of India in the background",
+  "author": "iMahesh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Taj_Palace_Hotel_and_Taj_Tower_with_the_iconic_Gateway_of_India_in_the_background.jpg"
+ },
+ "pune": {
+  "slug": "pune",
+  "file": "/images/destinations/pune.webp",
+  "alt": "Pune, Maharashtra",
+  "title": "Front view of Shaniwar Wada illuminated",
+  "author": "DesiBoy101",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_view_of_Shaniwar_Wada_illuminated.jpg"
+ },
+ "nashik": {
+  "slug": "nashik",
+  "file": "/images/destinations/nashik.webp",
+  "alt": "Nashik, Maharashtra",
+  "title": "Trimbakeshwar Temple-Nashik-Maharashtra-1",
+  "author": "Abhideo21",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trimbakeshwar_Temple-Nashik-Maharashtra-1.jpg"
+ },
+ "shirdi": {
+  "slug": "shirdi",
+  "file": "/images/destinations/shirdi.webp",
+  "alt": "Shirdi, Maharashtra",
+  "title": "Shiridi",
+  "author": "Thurlapati",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shiridi.jpg"
+ },
+ "shani-shingnapur": {
+  "slug": "shani-shingnapur",
+  "file": "/images/destinations/shani-shingnapur.webp",
+  "alt": "Shani Shingnapur, Maharashtra",
+  "title": "Interior view of shani temple, Shani Shingnapur, Maharastra (1)",
+  "author": "K.Venkataramana",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_view_of_shani_temple,_Shani_Shingnapur,_Maharastra_(1).jpg"
+ },
+ "mahabaleshwar": {
+  "slug": "mahabaleshwar",
+  "file": "/images/destinations/mahabaleshwar.webp",
+  "alt": "Mahabaleshwar, Maharashtra",
+  "title": "MAHABALESWAR LANDSCAPE",
+  "author": "Amitban77",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAHABALESWAR_LANDSCAPE.jpg"
+ },
+ "lonavala": {
+  "slug": "lonavala",
+  "file": "/images/destinations/lonavala.webp",
+  "alt": "Lonavala, Maharashtra",
+  "title": "KARLA'S CAVES",
+  "author": "Kalpeshzala59",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:KARLA%27S_CAVES.JPG"
+ },
+ "chhatrapati-sambhajinagar": {
+  "slug": "chhatrapati-sambhajinagar",
+  "file": "/images/destinations/chhatrapati-sambhajinagar.webp",
+  "alt": "Chhatrapati Sambhajinagar, Maharashtra",
+  "title": "Courtyard and Mahabharata Reliefs at the Kailasa Temple, Ellora 01",
+  "author": "Rohit Sharma",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Courtyard_and_Mahabharata_Reliefs_at_the_Kailasa_Temple,_Ellora_01.jpg"
+ },
+ "tadoba": {
+  "slug": "tadoba",
+  "file": "/images/destinations/tadoba.webp",
+  "alt": "Tadoba, Maharashtra",
+  "title": "Panthera tigris tigris Tidoba 20150306",
+  "author": "Stephenekka",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panthera_tigris_tigris_Tidoba_20150306.jpg"
+ },
+ "alibaug": {
+  "slug": "alibaug",
+  "file": "/images/destinations/alibaug.webp",
+  "alt": "Alibaug, Maharashtra",
+  "title": "Kolaba Fort, Alibag (4661939275)",
+  "author": "Vikas Rana from Bangalore",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kolaba_Fort,_Alibag_(4661939275).jpg"
+ },
+ "north-goa": {
+  "slug": "north-goa",
+  "file": "/images/destinations/north-goa.webp",
+  "alt": "North Goa, Goa",
+  "title": "Vagator Beach, Goa, India",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vagator_Beach,_Goa,_India.jpg"
+ },
+ "south-goa": {
+  "slug": "south-goa",
+  "file": "/images/destinations/south-goa.webp",
+  "alt": "South Goa, Goa",
+  "title": "Agonda beach - panoramio",
+  "author": "Tuderna",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agonda_beach_-_panoramio.jpg"
+ },
+ "panaji": {
+  "slug": "panaji",
+  "file": "/images/destinations/panaji.webp",
+  "alt": "Panaji, Goa",
+  "title": "Panaji, nostra signora dell'immacolata concezione, esterno 04",
+  "author": "Sailko",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panaji,_nostra_signora_dell%27immacolata_concezione,_esterno_04.jpg"
+ },
+ "calangute": {
+  "slug": "calangute",
+  "file": "/images/destinations/calangute.webp",
+  "alt": "Calangute, Goa",
+  "title": "Sunset at Calangute",
+  "author": "Aditya Mandke",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_at_Calangute.jpg"
+ },
+ "baga": {
+  "slug": "baga",
+  "file": "/images/destinations/baga.webp",
+  "alt": "Baga, Goa",
+  "title": "Baga Beach 25012016",
+  "author": "Nikhilb239",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baga_Beach_25012016.jpg"
+ },
+ "anjuna": {
+  "slug": "anjuna",
+  "file": "/images/destinations/anjuna.webp",
+  "alt": "Anjuna, Goa",
+  "title": "Anjuna Beach, Goa, India, Legendary Curlies beach shack",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anjuna_Beach,_Goa,_India,_Legendary_Curlies_beach_shack.jpg"
+ },
+ "candolim": {
+  "slug": "candolim",
+  "file": "/images/destinations/candolim.webp",
+  "alt": "Candolim, Goa",
+  "title": "Sinquerim Beach from the fort during Sunset",
+  "author": "iMahesh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sinquerim_Beach_from_the_fort_during_Sunset.jpg"
+ },
+ "palolem": {
+  "slug": "palolem",
+  "file": "/images/destinations/palolem.webp",
+  "alt": "Palolem, Goa",
+  "title": "Palolem Beach, South Goa",
+  "author": "iMahesh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palolem_Beach,_South_Goa.jpg"
+ },
+ "old-goa": {
+  "slug": "old-goa",
+  "file": "/images/destinations/old-goa.webp",
+  "alt": "Old Goa, Goa",
+  "title": "Front Elevation of Basilica of Bom Jesus",
+  "author": "iMahesh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_Elevation_of_Basilica_of_Bom_Jesus.jpg"
+ },
+ "dudhsagar-falls": {
+  "slug": "dudhsagar-falls",
+  "file": "/images/destinations/dudhsagar-falls.webp",
+  "alt": "Dudhsagar Falls, Goa",
+  "title": "Konkan Express",
+  "author": "Subumecher",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Konkan_Express.jpg"
+ },
+ "diu": {
+  "slug": "diu",
+  "file": "/images/destinations/diu.webp",
+  "alt": "Diu, Dadra and Nagar Haveli and Daman and Diu",
+  "title": "Diu fort Diu india",
+  "author": "Sumit sharma",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diu_fort_Diu_india.jpg"
+ },
+ "daman": {
+  "slug": "daman",
+  "file": "/images/destinations/daman.webp",
+  "alt": "Daman, Dadra and Nagar Haveli and Daman and Diu",
+  "title": "OLD AND NEW LIGHT HOUSES IN DAMAN, INDIA",
+  "author": "Sethi kc",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:OLD_AND_NEW_LIGHT_HOUSES_IN_DAMAN,_INDIA.jpg"
+ },
+ "silvassa": {
+  "slug": "silvassa",
+  "file": "/images/destinations/silvassa.webp",
+  "alt": "Silvassa, Dadra and Nagar Haveli and Daman and Diu",
+  "title": "Dadra and Nagar Haveli Silvassa 3",
+  "author": "Sharada Prasad CS from Berkeley, India",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dadra_and_Nagar_Haveli_Silvassa_3.jpg"
+ },
+ "munnar": {
+  "slug": "munnar",
+  "file": "/images/destinations/munnar.webp",
+  "alt": "Munnar, Kerala",
+  "title": "Munnar tea garden Nov-2026 2",
+  "author": "Joydeep Chakraborty",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Munnar_tea_garden_Nov-2026_2.jpg"
+ },
+ "alappuzha": {
+  "slug": "alappuzha",
+  "file": "/images/destinations/alappuzha.webp",
+  "alt": "Alappuzha, Kerala",
+  "title": "Kerala backwaters, Canal, Palm trees, India",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerala_backwaters,_Canal,_Palm_trees,_India.jpg"
+ },
+ "thekkady": {
+  "slug": "thekkady",
+  "file": "/images/destinations/thekkady.webp",
+  "alt": "Thekkady, Kerala",
+  "title": "Periyar National Park",
+  "author": "Wouter Hagens",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Periyar_National_Park.JPG"
+ },
+ "kochi": {
+  "slug": "kochi",
+  "file": "/images/destinations/kochi.webp",
+  "alt": "Kochi, Kerala",
+  "title": "Kochi, Fishing nets at sunset, Kerala, India",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kochi,_Fishing_nets_at_sunset,_Kerala,_India.jpg"
+ },
+ "wayanad": {
+  "slug": "wayanad",
+  "file": "/images/destinations/wayanad.webp",
+  "alt": "Wayanad, Kerala",
+  "title": "Banasurasagar Main Dam",
+  "author": "KSEB",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banasurasagar_Main_Dam.jpg"
+ },
+ "kovalam": {
+  "slug": "kovalam",
+  "file": "/images/destinations/kovalam.webp",
+  "alt": "Kovalam, Kerala",
+  "title": "Kovalam beach trivandrum kerala",
+  "author": "Georgeumartin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kovalam_beach_trivandrum_kerala.jpg"
+ },
+ "varkala": {
+  "slug": "varkala",
+  "file": "/images/destinations/varkala.webp",
+  "alt": "Varkala, Kerala",
+  "title": "Varkala Beach, Varkala, Kerala",
+  "author": "Devender Goyal",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Varkala_Beach,_Varkala,_Kerala.jpg"
+ },
+ "kumarakom": {
+  "slug": "kumarakom",
+  "file": "/images/destinations/kumarakom.webp",
+  "alt": "Kumarakom, Kerala",
+  "title": "Kumarkom",
+  "author": "Jigyasu",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kumarkom.jpg"
+ },
+ "athirappilly": {
+  "slug": "athirappilly",
+  "file": "/images/destinations/athirappilly.webp",
+  "alt": "Athirappilly, Kerala",
+  "title": "The View of the Athirapally Falls during the onset of Monsoon",
+  "author": "Jan Joseph George",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_View_of_the_Athirapally_Falls_during_the_onset_of_Monsoon.jpg"
+ },
+ "thiruvananthapuram": {
+  "slug": "thiruvananthapuram",
+  "file": "/images/destinations/thiruvananthapuram.webp",
+  "alt": "Thiruvananthapuram, Kerala",
+  "title": "Padmanabhaswamy Temple (78808)",
+  "author": "Manukrishnan80",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Padmanabhaswamy_Temple_(78808).jpg"
+ },
+ "bengaluru": {
+  "slug": "bengaluru",
+  "file": "/images/destinations/bengaluru.webp",
+  "alt": "Bengaluru, Karnataka",
+  "title": "Lighting of Vidhana Soudha",
+  "author": "Yashaswi.jayakumar",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lighting_of_Vidhana_Soudha.jpg"
+ },
+ "mysuru": {
+  "slug": "mysuru",
+  "file": "/images/destinations/mysuru.webp",
+  "alt": "Mysuru, Karnataka",
+  "title": "Mysore Palace (1)",
+  "author": "Hari R",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_(1).jpg"
+ },
+ "coorg": {
+  "slug": "coorg",
+  "file": "/images/destinations/coorg.webp",
+  "alt": "Coorg, Karnataka",
+  "title": "Tadiandamol Valley, Western Ghats",
+  "author": "Jyotirmoy",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tadiandamol_Valley,_Western_Ghats.jpg"
+ },
+ "chikmagalur": {
+  "slug": "chikmagalur",
+  "file": "/images/destinations/chikmagalur.webp",
+  "alt": "Chikmagalur, Karnataka",
+  "title": "Landscapes of Western Ghats from Mullayyanagiri Betta",
+  "author": "iMahesh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscapes_of_Western_Ghats_from_Mullayyanagiri_Betta.jpg"
+ },
+ "hampi": {
+  "slug": "hampi",
+  "file": "/images/destinations/hampi.webp",
+  "alt": "Hampi, Karnataka",
+  "title": "Wide angle of Galigopuram of Virupaksha Temple, Hampi (04) (cropped)",
+  "author": "iMahesh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wide_angle_of_Galigopuram_of_Virupaksha_Temple,_Hampi_(04)_(cropped).jpg"
+ },
+ "gokarna": {
+  "slug": "gokarna",
+  "file": "/images/destinations/gokarna.webp",
+  "alt": "Gokarna, Karnataka",
+  "title": "Om beach Gokarna",
+  "author": "Axis of eran",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Om_beach_Gokarna.JPG"
+ },
+ "udupi": {
+  "slug": "udupi",
+  "file": "/images/destinations/udupi.webp",
+  "alt": "Udupi, Karnataka",
+  "title": "Udupi Sri Krishna Matha Temple",
+  "author": "Ashok Prabhakaran from Chennai, India",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Udupi_Sri_Krishna_Matha_Temple.jpg"
+ },
+ "murudeshwar": {
+  "slug": "murudeshwar",
+  "file": "/images/destinations/murudeshwar.webp",
+  "alt": "Murudeshwar, Karnataka",
+  "title": "Murdeshwar beach from the rajagopuram of the Murdeshwar temple",
+  "author": "Starstuffseyyon",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murdeshwar_beach_from_the_rajagopuram_of_the_Murdeshwar_temple.jpg"
+ },
+ "bandipur": {
+  "slug": "bandipur",
+  "file": "/images/destinations/bandipur.webp",
+  "alt": "Bandipur, Karnataka",
+  "title": "Prince in the Jungle crop",
+  "author": "User:Prasadchangarath",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prince_in_the_Jungle_crop.jpg"
+ },
+ "badami": {
+  "slug": "badami",
+  "file": "/images/destinations/badami.webp",
+  "alt": "Badami, Karnataka",
+  "title": "A-cave-temple-at-badami",
+  "author": "Rajeshodayanchal",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:A-cave-temple-at-badami.JPG"
+ },
+ "chennai": {
+  "slug": "chennai",
+  "file": "/images/destinations/chennai.webp",
+  "alt": "Chennai, Tamil Nadu",
+  "title": "Kapaleeshwarar Temple, Mylapore, Chennai, India",
+  "author": "N. Vivekananthamoorthy",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kapaleeshwarar_Temple,_Mylapore,_Chennai,_India.jpg"
+ },
+ "ooty": {
+  "slug": "ooty",
+  "file": "/images/destinations/ooty.webp",
+  "alt": "Ooty, Tamil Nadu",
+  "title": "NMR train at Ketti 05-02-26 75",
+  "author": "A.M.Hurrell (photo)No machine-readable author provided. AHEMSLTD~commonswiki assumed (based on copyright claims).",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMR_train_at_Ketti_05-02-26_75.jpeg"
+ },
+ "kodaikanal": {
+  "slug": "kodaikanal",
+  "file": "/images/destinations/kodaikanal.webp",
+  "alt": "Kodaikanal, Tamil Nadu",
+  "title": "Kodaikanal Lake 2",
+  "author": "Devasenathipathi1957",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodaikanal_Lake_2.jpg"
+ },
+ "madurai": {
+  "slug": "madurai",
+  "file": "/images/destinations/madurai.webp",
+  "alt": "Madurai, Tamil Nadu",
+  "title": "S-TN-34 Meenakshi Amman Temple South Gopuram enriched with delicate Stucco works",
+  "author": "MADHURANTHAKAN JAGADEESAN",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:S-TN-34_Meenakshi_Amman_Temple_South_Gopuram_enriched_with_delicate_Stucco_works.jpg"
+ },
+ "rameswaram": {
+  "slug": "rameswaram",
+  "file": "/images/destinations/rameswaram.webp",
+  "alt": "Rameswaram, Tamil Nadu",
+  "title": "Ramanathaswamy temple Entrance",
+  "author": "Wanderlusts",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramanathaswamy_temple_Entrance.jpg"
+ },
+ "kanyakumari": {
+  "slug": "kanyakumari",
+  "file": "/images/destinations/kanyakumari.webp",
+  "alt": "Kanyakumari, Tamil Nadu",
+  "title": "RockMemorial",
+  "author": "Gan13166",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:RockMemorial.jpg"
+ },
+ "coimbatore": {
+  "slug": "coimbatore",
+  "file": "/images/destinations/coimbatore.webp",
+  "alt": "Coimbatore, Tamil Nadu",
+  "title": "Adiyogi Shiva steel burst 2018",
+  "author": "Prabhuthiru57",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adiyogi_Shiva_steel_burst_2018.jpg"
+ },
+ "mahabalipuram": {
+  "slug": "mahabalipuram",
+  "file": "/images/destinations/mahabalipuram.webp",
+  "alt": "Mahabalipuram, Tamil Nadu",
+  "title": "Shore Temple -Mamallapuram -Tamil Nadu -N-TN-C55",
+  "author": "Swarna1311",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg"
+ },
+ "thanjavur": {
+  "slug": "thanjavur",
+  "file": "/images/destinations/thanjavur.webp",
+  "alt": "Thanjavur, Tamil Nadu",
+  "title": "Brihadisvara Temple during Maha Shivaratri-WUS03611 (edit)",
+  "author": "Original: Rainer Halama Derivative work: UnpetitproleX",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_(edit).jpg"
+ },
+ "yercaud": {
+  "slug": "yercaud",
+  "file": "/images/destinations/yercaud.webp",
+  "alt": "Yercaud, Tamil Nadu",
+  "title": "Yercaud lake",
+  "author": "Riju K",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yercaud_lake.jpg"
+ },
+ "tirupati-balaji": {
+  "slug": "tirupati-balaji",
+  "file": "/images/destinations/tirupati-balaji.webp",
+  "alt": "Tirupati Balaji, Andhra Pradesh",
+  "title": "Tirumala 090615",
+  "author": "Nikhilb239",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tirumala_090615.jpg"
+ },
+ "srisailam": {
+  "slug": "srisailam",
+  "file": "/images/destinations/srisailam.webp",
+  "alt": "Srisailam, Andhra Pradesh",
+  "title": "Srisailam-temple-entrance",
+  "author": "Chintohere",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Srisailam-temple-entrance.jpg"
+ },
+ "visakhapatnam": {
+  "slug": "visakhapatnam",
+  "file": "/images/destinations/visakhapatnam.webp",
+  "alt": "Visakhapatnam, Andhra Pradesh",
+  "title": "A view of Beach and Bay of Bengal from Kailasagiri",
+  "author": "Ravikiran Rao",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_view_of_Beach_and_Bay_of_Bengal_from_Kailasagiri.JPG"
+ },
+ "araku-valley": {
+  "slug": "araku-valley",
+  "file": "/images/destinations/araku-valley.webp",
+  "alt": "Araku Valley, Andhra Pradesh",
+  "title": "Araku Valley, Visakhapatnam",
+  "author": "Maina Tudu",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araku_Valley,_Visakhapatnam.jpg"
+ },
+ "vijayawada": {
+  "slug": "vijayawada",
+  "file": "/images/destinations/vijayawada.webp",
+  "alt": "Vijayawada, Andhra Pradesh",
+  "title": "Prakasam Barrage from Vijayawada to Guntur 2 (November 2018)",
+  "author": "IM3847",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prakasam_Barrage_from_Vijayawada_to_Guntur_2_(November_2018).jpg"
+ },
+ "amaravati": {
+  "slug": "amaravati",
+  "file": "/images/destinations/amaravati.webp",
+  "alt": "Amaravati, Andhra Pradesh",
+  "title": "Dhyaan buddha Amaravthi",
+  "author": "Koushik03",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dhyaan_buddha_Amaravthi.jpg"
+ },
+ "lepakshi": {
+  "slug": "lepakshi",
+  "file": "/images/destinations/lepakshi.webp",
+  "alt": "Lepakshi, Andhra Pradesh",
+  "title": "Basavannah statue at Lepakshi",
+  "author": "Poornakedar",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basavannah_statue_at_Lepakshi.JPG"
+ },
+ "gandikota": {
+  "slug": "gandikota",
+  "file": "/images/destinations/gandikota.webp",
+  "alt": "Gandikota, Andhra Pradesh",
+  "title": "Indian Grand Canyon Sudhakar Bichali",
+  "author": "Sudhakarbichali",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Grand_Canyon_Sudhakar_Bichali.jpg"
+ },
+ "srikalahasti": {
+  "slug": "srikalahasti",
+  "file": "/images/destinations/srikalahasti.webp",
+  "alt": "Srikalahasti, Andhra Pradesh",
+  "title": "Sri Kala Hasti",
+  "author": "Kalyan Kumar",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Kala_Hasti.jpg"
+ },
+ "horsley-hills": {
+  "slug": "horsley-hills",
+  "file": "/images/destinations/horsley-hills.webp",
+  "alt": "Horsley Hills, Andhra Pradesh",
+  "title": "Horsley hills HDR",
+  "author": "Shyamal",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horsley_hills_HDR.jpg"
+ },
+ "hyderabad": {
+  "slug": "hyderabad",
+  "file": "/images/destinations/hyderabad.webp",
+  "alt": "Hyderabad, Telangana",
+  "title": "Minaret of charminar 12032012",
+  "author": "Joydeep",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minaret_of_charminar_12032012.jpg"
+ },
+ "warangal": {
+  "slug": "warangal",
+  "file": "/images/destinations/warangal.webp",
+  "alt": "Warangal, Telangana",
+  "title": "Kakatiya Kala Thoranam 14",
+  "author": "Torchtelangana",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kakatiya_Kala_Thoranam_14.jpg"
+ },
+ "ramoji-film-city": {
+  "slug": "ramoji-film-city",
+  "file": "/images/destinations/ramoji-film-city.webp",
+  "alt": "Ramoji Film City, Telangana",
+  "title": "Ramoji Film City",
+  "author": "Shillika",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramoji_Film_City.jpg"
+ },
+ "yadadri": {
+  "slug": "yadadri",
+  "file": "/images/destinations/yadadri.webp",
+  "alt": "Yadadri, Telangana",
+  "title": "Yadadri Temple on the hilltop",
+  "author": "Saket789",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yadadri_Temple_on_the_hilltop.jpg"
+ },
+ "bhadrachalam": {
+  "slug": "bhadrachalam",
+  "file": "/images/destinations/bhadrachalam.webp",
+  "alt": "Bhadrachalam, Telangana",
+  "title": "Sri sita rama temple bhadrachalam temple view",
+  "author": "WithShivaram",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_sita_rama_temple_bhadrachalam_temple_view.jpg"
+ },
+ "nagarjuna-sagar": {
+  "slug": "nagarjuna-sagar",
+  "file": "/images/destinations/nagarjuna-sagar.webp",
+  "alt": "Nagarjuna Sagar, Telangana",
+  "title": "NagarjunaSagarDam",
+  "author": "Sumanthk at English Wikipedia",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:NagarjunaSagarDam.JPG"
+ },
+ "basara": {
+  "slug": "basara",
+  "file": "/images/destinations/basara.webp",
+  "alt": "Basara, Telangana",
+  "title": "Basar Temple view 02",
+  "author": "RameshSharma",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basar_Temple_view_02.jpg"
+ },
+ "ananthagiri-hills": {
+  "slug": "ananthagiri-hills",
+  "file": "/images/destinations/ananthagiri-hills.webp",
+  "alt": "Ananthagiri Hills, Telangana",
+  "title": "Ananthagiri Hills",
+  "author": "Praveen120",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ananthagiri_Hills.JPG"
+ },
+ "medak": {
+  "slug": "medak",
+  "file": "/images/destinations/medak.webp",
+  "alt": "Medak, Telangana",
+  "title": "Medak Cathedral (1)",
+  "author": "Kithnkin",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medak_Cathedral_(1).jpg"
+ },
+ "white-town": {
+  "slug": "white-town",
+  "file": "/images/destinations/white-town.webp",
+  "alt": "White Town, Puducherry",
+  "title": "Pondicherry-Rock beach aerial view",
+  "author": "Karthik Easvur",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pondicherry-Rock_beach_aerial_view.jpg"
+ },
+ "auroville": {
+  "slug": "auroville",
+  "file": "/images/destinations/auroville.webp",
+  "alt": "Auroville, Puducherry",
+  "title": "Town Hall of Auroville",
+  "author": "Kaspar Konrad",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Town_Hall_of_Auroville.jpg"
+ },
+ "paradise-beach": {
+  "slug": "paradise-beach",
+  "file": "/images/destinations/paradise-beach.webp",
+  "alt": "Paradise Beach, Puducherry",
+  "title": "Paradise beach in pondicherry",
+  "author": "Ehteshaam Khatri",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paradise_beach_in_pondicherry.jpg"
+ },
+ "karaikal": {
+  "slug": "karaikal",
+  "file": "/images/destinations/karaikal.webp",
+  "alt": "Karaikal, Puducherry",
+  "title": "Thirunallar Dharbaranyeeswarar Temple and Tank",
+  "author": "VasuVR",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thirunallar_Dharbaranyeeswarar_Temple_and_Tank.jpg"
+ },
+ "ujjain": {
+  "slug": "ujjain",
+  "file": "/images/destinations/ujjain.webp",
+  "alt": "Ujjain, Madhya Pradesh",
+  "title": "Mahakaleshwar Temple, Ujjain",
+  "author": "Ashverse",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahakaleshwar_Temple,_Ujjain.jpg"
+ },
+ "omkareshwar": {
+  "slug": "omkareshwar",
+  "file": "/images/destinations/omkareshwar.webp",
+  "alt": "Omkareshwar, Madhya Pradesh",
+  "title": "Omkareswar Jyotirlinga",
+  "author": "Deveshc92",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omkareswar_Jyotirlinga.jpg"
+ },
+ "indore": {
+  "slug": "indore",
+  "file": "/images/destinations/indore.webp",
+  "alt": "Indore, Madhya Pradesh",
+  "title": "Indore Rajwada01",
+  "author": "DeepakNigam",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indore_Rajwada01.jpg"
+ },
+ "bhopal": {
+  "slug": "bhopal",
+  "file": "/images/destinations/bhopal.webp",
+  "alt": "Bhopal, Madhya Pradesh",
+  "title": "Stupa 1, Sanchi 02",
+  "author": "Bernard Gagnon",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stupa_1,_Sanchi_02.jpg"
+ },
+ "khajuraho": {
+  "slug": "khajuraho",
+  "file": "/images/destinations/khajuraho.webp",
+  "alt": "Khajuraho, Madhya Pradesh",
+  "title": "Kandariya Mahadev General view",
+  "author": "Itsmalay~commonswiki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kandariya_Mahadev_General_view.jpg"
+ },
+ "pachmarhi": {
+  "slug": "pachmarhi",
+  "file": "/images/destinations/pachmarhi.webp",
+  "alt": "Pachmarhi, Madhya Pradesh",
+  "title": "Pachmarhi valley Madhya Pradesh INDIA",
+  "author": "Abhayashok",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pachmarhi_valley_Madhya_Pradesh_INDIA.jpg"
+ },
+ "kanha": {
+  "slug": "kanha",
+  "file": "/images/destinations/kanha.webp",
+  "alt": "Kanha, Madhya Pradesh",
+  "title": "Tiger Kanha National Park",
+  "author": "Davidvraju",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiger_Kanha_National_Park.jpg"
+ },
+ "bandhavgarh": {
+  "slug": "bandhavgarh",
+  "file": "/images/destinations/bandhavgarh.webp",
+  "alt": "Bandhavgarh, Madhya Pradesh",
+  "title": "Sambar in Bandhavgarh National Park 04",
+  "author": "Bernard Gagnon",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sambar_in_Bandhavgarh_National_Park_04.jpg"
+ },
+ "pench": {
+  "slug": "pench",
+  "file": "/images/destinations/pench.webp",
+  "alt": "Pench, Madhya Pradesh",
+  "title": "Pench Safari",
+  "author": "ChanchalJhanwar",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pench_Safari.jpg"
+ },
+ "orchha": {
+  "slug": "orchha",
+  "file": "/images/destinations/orchha.webp",
+  "alt": "Orchha, Madhya Pradesh",
+  "title": "Le Jehangir Mahal (Orchha) (8451914174)",
+  "author": "Jean-Pierre Dalbéra from Paris, France",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Jehangir_Mahal_(Orchha)_(8451914174).jpg"
+ },
+ "raipur": {
+  "slug": "raipur",
+  "file": "/images/destinations/raipur.webp",
+  "alt": "Raipur, Chhattisgarh",
+  "title": "Naya Raipur, Sector 19",
+  "author": "VishuN",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naya_Raipur,_Sector_19.png"
+ },
+ "jagdalpur": {
+  "slug": "jagdalpur",
+  "file": "/images/destinations/jagdalpur.webp",
+  "alt": "Jagdalpur, Chhattisgarh",
+  "title": "Kanger valley National Park",
+  "author": "VishuN",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanger_valley_National_Park.png"
+ },
+ "chitrakote-falls": {
+  "slug": "chitrakote-falls",
+  "file": "/images/destinations/chitrakote-falls.webp",
+  "alt": "Chitrakote Falls, Chhattisgarh",
+  "title": "Chitrakot waterfalls",
+  "author": "Iamg at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chitrakot_waterfalls.JPG"
+ },
+ "sirpur": {
+  "slug": "sirpur",
+  "file": "/images/destinations/sirpur.webp",
+  "alt": "Sirpur, Chhattisgarh",
+  "title": "Laxman temple at sirpur,chhattisgarh,india",
+  "author": "Mohnish1208",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laxman_temple_at_sirpur,chhattisgarh,india.JPG"
+ },
+ "mainpat": {
+  "slug": "mainpat",
+  "file": "/images/destinations/mainpat.webp",
+  "alt": "Mainpat, Chhattisgarh",
+  "title": "MAINPAT LANDSCAPE",
+  "author": "Xtra Click",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAINPAT_LANDSCAPE.jpg"
+ },
+ "dongargarh": {
+  "slug": "dongargarh",
+  "file": "/images/destinations/dongargarh.webp",
+  "alt": "Dongargarh, Chhattisgarh",
+  "title": "Arieal View from Maa Bamleshwari Devi Temple on a hilltop",
+  "author": "Sandeep shrivastava102",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arieal_View_from_Maa_Bamleshwari_Devi_Temple_on_a_hilltop.JPG"
+ },
+ "kolkata": {
+  "slug": "kolkata",
+  "file": "/images/destinations/kolkata.webp",
+  "alt": "Kolkata, West Bengal",
+  "title": "Victoria Memorial situated in Kolkata",
+  "author": "Subhrajyoti07",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victoria_Memorial_situated_in_Kolkata.jpg"
+ },
+ "darjeeling": {
+  "slug": "darjeeling",
+  "file": "/images/destinations/darjeeling.webp",
+  "alt": "Darjeeling, West Bengal",
+  "title": "DarjeelingTrainFruitshop (2)",
+  "author": "Arne Hückelheim 2010-09-21 12:41:53 This is a cropped in which the glare has been lessened",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:DarjeelingTrainFruitshop_(2).jpg"
+ },
+ "kalimpong": {
+  "slug": "kalimpong",
+  "file": "/images/destinations/kalimpong.webp",
+  "alt": "Kalimpong, West Bengal",
+  "title": "View of Kalimpong, India",
+  "author": "Bernard Gagnon",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Kalimpong,_India.jpg"
+ },
+ "sundarbans": {
+  "slug": "sundarbans",
+  "file": "/images/destinations/sundarbans.webp",
+  "alt": "Sundarbans, West Bengal",
+  "title": "Sundarban Tiger",
+  "author": "Soumyajit Nandy",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sundarban_Tiger.jpg"
+ },
+ "dooars": {
+  "slug": "dooars",
+  "file": "/images/destinations/dooars.webp",
+  "alt": "Dooars, West Bengal",
+  "title": "Wallowing rhinos Jaldapara WLS AJT Johnsinhgh",
+  "author": "A. J. T. Johnsingh, WWF-India and NCF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wallowing_rhinos_Jaldapara_WLS_AJT_Johnsinhgh.jpg"
+ },
+ "shantiniketan": {
+  "slug": "shantiniketan",
+  "file": "/images/destinations/shantiniketan.webp",
+  "alt": "Shantiniketan, West Bengal",
+  "title": "Shantiniketan Bari of Rabindranath Tagore",
+  "author": "Billjones94",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shantiniketan_Bari_of_Rabindranath_Tagore.jpg"
+ },
+ "digha": {
+  "slug": "digha",
+  "file": "/images/destinations/digha.webp",
+  "alt": "Digha, West Bengal",
+  "title": "New Digha Sea beach in Digha 07",
+  "author": "Pinakpani",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Digha_Sea_beach_in_Digha_07.jpg"
+ },
+ "murshidabad": {
+  "slug": "murshidabad",
+  "file": "/images/destinations/murshidabad.webp",
+  "alt": "Murshidabad, West Bengal",
+  "title": "Hazarduari Palace, Murshidabad illuminated at night",
+  "author": "DeepanjanGhosh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hazarduari_Palace,_Murshidabad_illuminated_at_night.jpg"
+ },
+ "bishnupur": {
+  "slug": "bishnupur",
+  "file": "/images/destinations/bishnupur.webp",
+  "alt": "Bishnupur, West Bengal",
+  "title": "Rasmancha Arnab Dutta 2011",
+  "author": "Jonoikobangali",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rasmancha_Arnab_Dutta_2011.JPG"
+ },
+ "siliguri": {
+  "slug": "siliguri",
+  "file": "/images/destinations/siliguri.webp",
+  "alt": "Siliguri, West Bengal",
+  "title": "Coronation Bridge, West Bengal, India",
+  "author": "QuasimHussain",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coronation_Bridge,_West_Bengal,_India.JPG"
+ },
+ "puri": {
+  "slug": "puri",
+  "file": "/images/destinations/puri.webp",
+  "alt": "Puri, Odisha",
+  "title": "Shri Jagannath temple",
+  "author": "Prachites",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_Jagannath_temple.jpg"
+ },
+ "konark": {
+  "slug": "konark",
+  "file": "/images/destinations/konark.webp",
+  "alt": "Konark, Odisha",
+  "title": "Konarka Temple",
+  "author": "Subham9423",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Konarka_Temple.jpg"
+ },
+ "bhubaneswar": {
+  "slug": "bhubaneswar",
+  "file": "/images/destinations/bhubaneswar.webp",
+  "alt": "Bhubaneswar, Odisha",
+  "title": "Muktesvar Temple",
+  "author": "Robin Mohapatra",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muktesvar_Temple.jpg"
+ },
+ "chilika-lake": {
+  "slug": "chilika-lake",
+  "file": "/images/destinations/chilika-lake.webp",
+  "alt": "Chilika Lake, Odisha",
+  "title": "Birds eyeview of Chilika Lake",
+  "author": "Government of Odisha",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birds_eyeview_of_Chilika_Lake.jpg"
+ },
+ "gopalpur-on-sea": {
+  "slug": "gopalpur-on-sea",
+  "file": "/images/destinations/gopalpur-on-sea.webp",
+  "alt": "Gopalpur-on-Sea, Odisha",
+  "title": "Gpur",
+  "author": "Gurudattapanda",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gpur.JPG"
+ },
+ "simlipal": {
+  "slug": "simlipal",
+  "file": "/images/destinations/simlipal.webp",
+  "alt": "Simlipal, Odisha",
+  "title": "Simlipal tiger reserve",
+  "author": "Sreejeetmaity1998",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simlipal_tiger_reserve.jpg"
+ },
+ "bhitarkanika": {
+  "slug": "bhitarkanika",
+  "file": "/images/destinations/bhitarkanika.webp",
+  "alt": "Bhitarkanika, Odisha",
+  "title": "Sunrise at Bhitarakanika",
+  "author": "Puru150",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Bhitarakanika.jpg"
+ },
+ "sambalpur": {
+  "slug": "sambalpur",
+  "file": "/images/destinations/sambalpur.webp",
+  "alt": "Sambalpur, Odisha",
+  "title": "Hirakud Dam",
+  "author": "Government of Odisha",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hirakud_Dam.jpg"
+ },
+ "koraput": {
+  "slug": "koraput",
+  "file": "/images/destinations/koraput.webp",
+  "alt": "Koraput, Odisha",
+  "title": "Deomali",
+  "author": "Praptipanigrahi",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deomali.jpg"
+ },
+ "bodh-gaya": {
+  "slug": "bodh-gaya",
+  "file": "/images/destinations/bodh-gaya.webp",
+  "alt": "Bodh Gaya, Bihar",
+  "title": "Mahabodhi Temple South Wall (2)",
+  "author": "Sumitsurai",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahabodhi_Temple_South_Wall_(2).jpg"
+ },
+ "rajgir": {
+  "slug": "rajgir",
+  "file": "/images/destinations/rajgir.webp",
+  "alt": "Rajgir, Bihar",
+  "title": "Shanti Stupa at Rajgir (cropped)",
+  "author": "Photo Dharma from Penang, Malaysia",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shanti_Stupa_at_Rajgir_(cropped).jpg"
+ },
+ "nalanda": {
+  "slug": "nalanda",
+  "file": "/images/destinations/nalanda.webp",
+  "alt": "Nalanda, Bihar",
+  "title": "Temple No.- 3, Nalanda Archaeological Site",
+  "author": "Odantapuribs",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_No.-_3,_Nalanda_Archaeological_Site.jpg"
+ },
+ "patna": {
+  "slug": "patna",
+  "file": "/images/destinations/patna.webp",
+  "alt": "Patna, Bihar",
+  "title": "TheJoyof350thAnniversary@IncredibleIndia",
+  "author": "Harishu3011",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:TheJoyof350thAnniversary@IncredibleIndia.jpg"
+ },
+ "vaishali": {
+  "slug": "vaishali",
+  "file": "/images/destinations/vaishali.webp",
+  "alt": "Vaishali, Bihar",
+  "title": "N-BR-69 Raja Vishal Garh (5)",
+  "author": "Amaan Imam",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:N-BR-69_Raja_Vishal_Garh_(5).jpg"
+ },
+ "gaya": {
+  "slug": "gaya",
+  "file": "/images/destinations/gaya.webp",
+  "alt": "Gaya, Bihar",
+  "title": "Vishnupad Temple,Updated",
+  "author": "Deeppsychological",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vishnupad_Temple,Updated.jpg"
+ },
+ "valmiki-tiger-reserve": {
+  "slug": "valmiki-tiger-reserve",
+  "file": "/images/destinations/valmiki-tiger-reserve.webp",
+  "alt": "Valmiki Tiger Reserve, Bihar",
+  "title": "A lake in Darua Bari near Valmiki Tiger Researve",
+  "author": "Praanshu",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_lake_in_Darua_Bari_near_Valmiki_Tiger_Researve.jpg"
+ },
+ "sasaram": {
+  "slug": "sasaram",
+  "file": "/images/destinations/sasaram.webp",
+  "alt": "Sasaram, Bihar",
+  "title": "Sher Shah Suri Tomb",
+  "author": "Nandanupadhyay",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sher_Shah_Suri_Tomb.jpg"
+ },
+ "ranchi": {
+  "slug": "ranchi",
+  "file": "/images/destinations/ranchi.webp",
+  "alt": "Ranchi, Jharkhand",
+  "title": "Hundru Falls, Jharkhand, India 4",
+  "author": "Kingshuk Mondal",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hundru_Falls,_Jharkhand,_India_4.jpg"
+ },
+ "deoghar": {
+  "slug": "deoghar",
+  "file": "/images/destinations/deoghar.webp",
+  "alt": "Deoghar, Jharkhand",
+  "title": "Baidyanath temple and temple complex, Deoghar 04",
+  "author": "Pinakpani",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baidyanath_temple_and_temple_complex,_Deoghar_04.jpg"
+ },
+ "parasnath": {
+  "slug": "parasnath",
+  "file": "/images/destinations/parasnath.webp",
+  "alt": "Parasnath, Jharkhand",
+  "title": "Shikharji Parasnath Giridih",
+  "author": "CaptVijay",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shikharji_Parasnath_Giridih.jpg"
+ },
+ "netarhat": {
+  "slug": "netarhat",
+  "file": "/images/destinations/netarhat.webp",
+  "alt": "Netarhat, Jharkhand",
+  "title": "Pine trees of Netarhat Hill station",
+  "author": "Flashthomsom",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_trees_of_Netarhat_Hill_station.jpg"
+ },
+ "betla-national-park": {
+  "slug": "betla-national-park",
+  "file": "/images/destinations/betla-national-park.webp",
+  "alt": "Betla National Park, Jharkhand",
+  "title": "Entrance of Betla national park",
+  "author": "Marian kispotta",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_of_Betla_national_park.jpg"
+ },
+ "jamshedpur": {
+  "slug": "jamshedpur",
+  "file": "/images/destinations/jamshedpur.webp",
+  "alt": "Jamshedpur, Jharkhand",
+  "title": "Jubilee Park Jamshedpur",
+  "author": "Anupmahato",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jubilee_Park_Jamshedpur.jpg"
+ },
+ "hazaribagh": {
+  "slug": "hazaribagh",
+  "file": "/images/destinations/hazaribagh.webp",
+  "alt": "Hazaribagh, Jharkhand",
+  "title": "Megalithic burial site of Banadag, Hazaribagh",
+  "author": "Prantik16!",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Megalithic_burial_site_of_Banadag,_Hazaribagh.jpg"
+ },
+ "guwahati": {
+  "slug": "guwahati",
+  "file": "/images/destinations/guwahati.webp",
+  "alt": "Guwahati, Assam",
+  "title": "Umananda Temple in Peacock Island, Guwahati 02",
+  "author": "Pinakpani",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Umananda_Temple_in_Peacock_Island,_Guwahati_02.jpg"
+ },
+ "kamakhya-devi-temple": {
+  "slug": "kamakhya-devi-temple",
+  "file": "/images/destinations/kamakhya-devi-temple.webp",
+  "alt": "Kamakhya Devi Temple, Assam",
+  "title": "Kamakhya Temple - DEV 8829",
+  "author": "Devkmaravi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamakhya_Temple_-_DEV_8829.jpg"
+ },
+ "kaziranga": {
+  "slug": "kaziranga",
+  "file": "/images/destinations/kaziranga.webp",
+  "alt": "Kaziranga, Assam",
+  "title": "Beauty of Kaziranga National Park",
+  "author": "Diganta Talukdar",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beauty_of_Kaziranga_National_Park.jpg"
+ },
+ "majuli": {
+  "slug": "majuli",
+  "file": "/images/destinations/majuli.webp",
+  "alt": "Majuli, Assam",
+  "title": "Doriya River of Majuli",
+  "author": "Dhrubazaan Photography",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doriya_River_of_Majuli.jpg"
+ },
+ "manas": {
+  "slug": "manas",
+  "file": "/images/destinations/manas.webp",
+  "alt": "Manas, Assam",
+  "title": "Manas landscape rhino",
+  "author": "AmAnand",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manas_landscape_rhino.jpg"
+ },
+ "tezpur": {
+  "slug": "tezpur",
+  "file": "/images/destinations/tezpur.webp",
+  "alt": "Tezpur, Assam",
+  "title": "Agnigarh Hill, Tezpur",
+  "author": "Anupom007bora at English Wikipedia",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agnigarh_Hill,_Tezpur.JPG"
+ },
+ "sivasagar": {
+  "slug": "sivasagar",
+  "file": "/images/destinations/sivasagar.webp",
+  "alt": "Sivasagar, Assam",
+  "title": "Ranghar - Assam",
+  "author": "anas shaikh",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ranghar_-_Assam.jpg"
+ },
+ "jorhat": {
+  "slug": "jorhat",
+  "file": "/images/destinations/jorhat.webp",
+  "alt": "Jorhat, Assam",
+  "title": "A Paris Peacock butterfly from Hoollongapar Gibbon Sanctuary, Jorhat - Assam",
+  "author": "কুমুদ ঘোষ",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Paris_Peacock_butterfly_from_Hoollongapar_Gibbon_Sanctuary,_Jorhat_-_Assam.jpg"
+ },
+ "haflong": {
+  "slug": "haflong",
+  "file": "/images/destinations/haflong.webp",
+  "alt": "Haflong, Assam",
+  "title": "Synod view point, Haflong",
+  "author": "JyotiPN",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Synod_view_point,_Haflong.jpg"
+ },
+ "dibrugarh": {
+  "slug": "dibrugarh",
+  "file": "/images/destinations/dibrugarh.webp",
+  "alt": "Dibrugarh, Assam",
+  "title": "Bogibeel Bridge view",
+  "author": "ujjal borah",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bogibeel_Bridge_view.jpg"
+ },
+ "shillong": {
+  "slug": "shillong",
+  "file": "/images/destinations/shillong.webp",
+  "alt": "Shillong, Meghalaya",
+  "title": "Elephant Falls Meghalaya",
+  "author": "Ishita Singh 015",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_Falls_Meghalaya.jpg"
+ },
+ "cherrapunji": {
+  "slug": "cherrapunji",
+  "file": "/images/destinations/cherrapunji.webp",
+  "alt": "Cherrapunji, Meghalaya",
+  "title": "NohKaLikai Falls V2 Wiki",
+  "author": "Vikramjit Kakati",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:NohKaLikai_Falls_V2_Wiki.jpg"
+ },
+ "dawki": {
+  "slug": "dawki",
+  "file": "/images/destinations/dawki.webp",
+  "alt": "Dawki, Meghalaya",
+  "title": "Dawki River, Meghalaya",
+  "author": "Madhumita Das",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dawki_River,_Meghalaya.jpg"
+ },
+ "mawlynnong": {
+  "slug": "mawlynnong",
+  "file": "/images/destinations/mawlynnong.webp",
+  "alt": "Mawlynnong, Meghalaya",
+  "title": "Mawlynnong - Cleanest village of Asia",
+  "author": "Madhumita Das",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mawlynnong_-_Cleanest_village_of_Asia.jpg"
+ },
+ "nongriat": {
+  "slug": "nongriat",
+  "file": "/images/destinations/nongriat.webp",
+  "alt": "Nongriat, Meghalaya",
+  "title": "Living root bridges, Nongriat village, Meghalaya2",
+  "author": "Arshiya Urveeja Bose",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Living_root_bridges,_Nongriat_village,_Meghalaya2.jpg"
+ },
+ "laitlum-canyon": {
+  "slug": "laitlum-canyon",
+  "file": "/images/destinations/laitlum-canyon.webp",
+  "alt": "Laitlum Canyon, Meghalaya",
+  "title": "Laitlum Canyon (4)",
+  "author": "ANKAN",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laitlum_Canyon_(4).jpg"
+ },
+ "mawsynram": {
+  "slug": "mawsynram",
+  "file": "/images/destinations/mawsynram.webp",
+  "alt": "Mawsynram, Meghalaya",
+  "title": "Nature made Shivalinga in Mawjymbuin Cave Mawsynram Meghalaya India",
+  "author": "Sharada Prasad CS",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nature_made_Shivalinga_in_Mawjymbuin_Cave_Mawsynram_Meghalaya_India.jpg"
+ },
+ "jowai": {
+  "slug": "jowai",
+  "file": "/images/destinations/jowai.webp",
+  "alt": "Jowai, Meghalaya",
+  "title": "Nartiang Durga Temple -3",
+  "author": "Vjsuseela",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nartiang_Durga_Temple_-3.jpg"
+ },
+ "umiam-lake": {
+  "slug": "umiam-lake",
+  "file": "/images/destinations/umiam-lake.webp",
+  "alt": "Umiam Lake, Meghalaya",
+  "title": "Umiam Lake from View Point (2)",
+  "author": "ANKAN",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Umiam_Lake_from_View_Point_(2).jpg"
+ },
+ "krang-suri-falls": {
+  "slug": "krang-suri-falls",
+  "file": "/images/destinations/krang-suri-falls.webp",
+  "alt": "Krang Suri Falls, Meghalaya",
+  "title": "Near Krang Suri Waterfall",
+  "author": "ANKAN",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Near_Krang_Suri_Waterfall.jpg"
+ },
+ "gangtok": {
+  "slug": "gangtok",
+  "file": "/images/destinations/gangtok.webp",
+  "alt": "Gangtok, Sikkim",
+  "title": "Rumtek Monastery alias Dharma Chakra Centre near Gangtok, East Sikkim 09",
+  "author": "Anjan Kumar Kundu",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rumtek_Monastery_alias_Dharma_Chakra_Centre_near_Gangtok,_East_Sikkim_09.jpg"
+ },
+ "pelling": {
+  "slug": "pelling",
+  "file": "/images/destinations/pelling.webp",
+  "alt": "Pelling, Sikkim",
+  "title": "Pemayangtse Monastery Sikkim India",
+  "author": "Prof Ranga Sai",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pemayangtse_Monastery_Sikkim_India.jpg"
+ },
+ "lachung": {
+  "slug": "lachung",
+  "file": "/images/destinations/lachung.webp",
+  "alt": "Lachung, Sikkim",
+  "title": "Lachung Town",
+  "author": "Indrajit Das",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lachung_Town.jpg"
+ },
+ "lachen": {
+  "slug": "lachen",
+  "file": "/images/destinations/lachen.webp",
+  "alt": "Lachen, Sikkim",
+  "title": "Manilakhang at Lachen Monastery in Lachen village, North Sikkim, India 02",
+  "author": "Amitabha Gupta",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manilakhang_at_Lachen_Monastery_in_Lachen_village,_North_Sikkim,_India_02.jpg"
+ },
+ "yumthang-valley": {
+  "slug": "yumthang-valley",
+  "file": "/images/destinations/yumthang-valley.webp",
+  "alt": "Yumthang Valley, Sikkim",
+  "title": "Yumthang valley, Lachung Sikkim India 2012",
+  "author": "Joginder Pathak",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yumthang_valley,_Lachung_Sikkim_India_2012.jpg"
+ },
+ "gurudongmar-lake": {
+  "slug": "gurudongmar-lake",
+  "file": "/images/destinations/gurudongmar-lake.webp",
+  "alt": "Gurudongmar Lake, Sikkim",
+  "title": "Gurudongmar Lake Sikkim, India (edit)",
+  "author": "Original: Yoghya Derivative work: UnpetitproleX",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gurudongmar_Lake_Sikkim,_India_(edit).jpg"
+ },
+ "tsomgo-lake": {
+  "slug": "tsomgo-lake",
+  "file": "/images/destinations/tsomgo-lake.webp",
+  "alt": "Tsomgo Lake, Sikkim",
+  "title": "Tsongmo Lake or Changu Lake - East Sikkim",
+  "author": "Indrajit Das",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg"
+ },
+ "nathula-pass": {
+  "slug": "nathula-pass",
+  "file": "/images/destinations/nathula-pass.webp",
+  "alt": "Nathula Pass, Sikkim",
+  "title": "Nathu La-Stairs",
+  "author": "Nathu_La-Stairs.JPG: Self (User:Ambuj.Saxena) derivative work: Mfield (talk)",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nathu_La-Stairs.JPG"
+ },
+ "ravangla": {
+  "slug": "ravangla",
+  "file": "/images/destinations/ravangla.webp",
+  "alt": "Ravangla, Sikkim",
+  "title": "Buddha statue at Buddha Park of Ravangla, Sikkim, India (1)",
+  "author": "Joydeep",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buddha_statue_at_Buddha_Park_of_Ravangla,_Sikkim,_India_(1).jpg"
+ },
+ "namchi": {
+  "slug": "namchi",
+  "file": "/images/destinations/namchi.webp",
+  "alt": "Namchi, Sikkim",
+  "title": "Siddhesvara Dham ( Namchi)",
+  "author": "Appra Singh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siddhesvara_Dham_(_Namchi).jpg"
+ },
+ "tawang": {
+  "slug": "tawang",
+  "file": "/images/destinations/tawang.webp",
+  "alt": "Tawang, Arunachal Pradesh",
+  "title": "TawangMonastery",
+  "author": "Rumelade",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:TawangMonastery.jpg"
+ },
+ "bomdila": {
+  "slug": "bomdila",
+  "file": "/images/destinations/bomdila.webp",
+  "alt": "Bomdila, Arunachal Pradesh",
+  "title": "Bomdila",
+  "author": "TassoRija",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bomdila.jpg"
+ },
+ "dirang": {
+  "slug": "dirang",
+  "file": "/images/destinations/dirang.webp",
+  "alt": "Dirang, Arunachal Pradesh",
+  "title": "Dirang Valley",
+  "author": "Itrajib",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dirang_Valley.jpg"
+ },
+ "ziro-valley": {
+  "slug": "ziro-valley",
+  "file": "/images/destinations/ziro-valley.webp",
+  "alt": "Ziro Valley, Arunachal Pradesh",
+  "title": "A cross section of luch green valley of Ziro",
+  "author": "Arunachal2007",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_cross_section_of_luch_green_valley_of_Ziro.jpg"
+ },
+ "itanagar": {
+  "slug": "itanagar",
+  "file": "/images/destinations/itanagar.webp",
+  "alt": "Itanagar, Arunachal Pradesh",
+  "title": "Gyakar Sinyi or Ganga Lake",
+  "author": "Mrkrish",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyakar_Sinyi_or_Ganga_Lake.jpg"
+ },
+ "pasighat": {
+  "slug": "pasighat",
+  "file": "/images/destinations/pasighat.webp",
+  "alt": "Pasighat, Arunachal Pradesh",
+  "title": "Pasighat Town - May2019",
+  "author": "Bhavikji",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pasighat_Town_-_May2019.jpg"
+ },
+ "roing": {
+  "slug": "roing",
+  "file": "/images/destinations/roing.webp",
+  "alt": "Roing, Arunachal Pradesh",
+  "title": "View from Bara Golai, 16 km north of Roing",
+  "author": "Anu007bora",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Bara_Golai,_16_km_north_of_Roing.jpg"
+ },
+ "namdapha": {
+  "slug": "namdapha",
+  "file": "/images/destinations/namdapha.webp",
+  "alt": "Namdapha, Arunachal Pradesh",
+  "title": "Forest snow Namdapha IMG 3373 04",
+  "author": "Rohit Naniwadekar",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forest_snow_Namdapha_IMG_3373_04.jpg"
+ },
+ "sangti-valley": {
+  "slug": "sangti-valley",
+  "file": "/images/destinations/sangti-valley.webp",
+  "alt": "Sangti Valley, Arunachal Pradesh",
+  "title": "Dirang Valley",
+  "author": "Itrajib",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dirang_Valley.jpg"
+ },
+ "kohima": {
+  "slug": "kohima",
+  "file": "/images/destinations/kohima.webp",
+  "alt": "Kohima, Nagaland",
+  "title": "Cemetery with kohima",
+  "author": "PP Yoonus",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cemetery_with_kohima.jpeg"
+ },
+ "dzukou-valley": {
+  "slug": "dzukou-valley",
+  "file": "/images/destinations/dzukou-valley.webp",
+  "alt": "Dzukou Valley, Nagaland",
+  "title": "Breathtaking beauty of Dzukou Valley in Manipur-Nagaland border (edit)",
+  "author": "Original: Samudra Bikash Hazarika Derivative work: UnpetitproleX",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_(edit).jpg"
+ },
+ "khonoma": {
+  "slug": "khonoma",
+  "file": "/images/destinations/khonoma.webp",
+  "alt": "Khonoma, Nagaland",
+  "title": "View of Khonoma (2024)",
+  "author": "Ly.n0m",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Khonoma_(2024).jpg"
+ },
+ "mokokchung": {
+  "slug": "mokokchung",
+  "file": "/images/destinations/mokokchung.webp",
+  "alt": "Mokokchung, Nagaland",
+  "title": "Mokokchung town",
+  "author": "Rocktim2019",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mokokchung_town.jpg"
+ },
+ "dimapur": {
+  "slug": "dimapur",
+  "file": "/images/destinations/dimapur.webp",
+  "alt": "Dimapur, Nagaland",
+  "title": "Kachari Ruins (a piece of history waiting to be explored)",
+  "author": "Mithun Katula",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kachari_Ruins_(a_piece_of_history_waiting_to_be_explored).jpg"
+ },
+ "imphal": {
+  "slug": "imphal",
+  "file": "/images/destinations/imphal.webp",
+  "alt": "Imphal, Manipur",
+  "title": "Kangla Fort, imphal",
+  "author": "Meghroddur",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kangla_Fort,_imphal.JPG"
+ },
+ "loktak-lake": {
+  "slug": "loktak-lake",
+  "file": "/images/destinations/loktak-lake.webp",
+  "alt": "Loktak Lake, Manipur",
+  "title": "The Loktak Lake",
+  "author": "Sudiptorana",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Loktak_Lake.jpg"
+ },
+ "keibul-lamjao-national-park": {
+  "slug": "keibul-lamjao-national-park",
+  "file": "/images/destinations/keibul-lamjao-national-park.webp",
+  "alt": "Keibul Lamjao National Park, Manipur",
+  "title": "Calotes mystaceus manipur",
+  "author": "ianaré sévi",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calotes_mystaceus_manipur.JPG"
+ },
+ "moirang": {
+  "slug": "moirang",
+  "file": "/images/destinations/moirang.webp",
+  "alt": "Moirang, Manipur",
+  "title": "INA Memorial, Moirang, Manipur (16)",
+  "author": "PP Yoonus",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:INA_Memorial,_Moirang,_Manipur_(16).jpeg"
+ },
+ "ukhrul": {
+  "slug": "ukhrul",
+  "file": "/images/destinations/ukhrul.webp",
+  "alt": "Ukhrul, Manipur",
+  "title": "A scene from Siroy National Park, Manipur (1)",
+  "author": "G Devadarshan Sharma",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_scene_from_Siroy_National_Park,_Manipur_(1).jpg"
+ },
+ "aizawl": {
+  "slug": "aizawl",
+  "file": "/images/destinations/aizawl.webp",
+  "alt": "Aizawl, Mizoram",
+  "title": "DowntownAizawl",
+  "author": "The Crazy Biker",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:DowntownAizawl.png"
+ },
+ "reiek": {
+  "slug": "reiek",
+  "file": "/images/destinations/reiek.webp",
+  "alt": "Reiek, Mizoram",
+  "title": "Reiek",
+  "author": "Coolcolney",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reiek.JPG"
+ },
+ "champhai": {
+  "slug": "champhai",
+  "file": "/images/destinations/champhai.webp",
+  "alt": "Champhai, Mizoram",
+  "title": "Champhai, Mizoram, from south, with Zotlang in the foreground",
+  "author": "Bogman",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Champhai,_Mizoram,_from_south,_with_Zotlang_in_the_foreground.jpg"
+ },
+ "phawngpui": {
+  "slug": "phawngpui",
+  "file": "/images/destinations/phawngpui.webp",
+  "alt": "Phawngpui, Mizoram",
+  "title": "Phawngpui national park",
+  "author": "Garima Singh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phawngpui_national_park.jpg"
+ },
+ "vantawng-falls": {
+  "slug": "vantawng-falls",
+  "file": "/images/destinations/vantawng-falls.webp",
+  "alt": "Vantawng Falls, Mizoram",
+  "title": "Vantawng falls base Pond Mizoram India",
+  "author": "Photos Worldwide",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vantawng_falls_base_Pond_Mizoram_India.jpg"
+ },
+ "agartala": {
+  "slug": "agartala",
+  "file": "/images/destinations/agartala.webp",
+  "alt": "Agartala, Tripura",
+  "title": "Ujjayanta palace Tripura State Museum Agartala India",
+  "author": "Sharada Prasad CS",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ujjayanta_palace_Tripura_State_Museum_Agartala_India.jpg"
+ },
+ "matabari": {
+  "slug": "matabari",
+  "file": "/images/destinations/matabari.webp",
+  "alt": "Matabari (Udaipur), Tripura",
+  "title": "Tripura Sundari Temple",
+  "author": "Bodhisattwa",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tripura_Sundari_Temple.JPG"
+ },
+ "neermahal": {
+  "slug": "neermahal",
+  "file": "/images/destinations/neermahal.webp",
+  "alt": "Neermahal, Tripura",
+  "title": "Neer Mahal, the water palace of Tripura 02",
+  "author": "Kingshuk Mondal",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neer_Mahal,_the_water_palace_of_Tripura_02.jpg"
+ },
+ "unakoti": {
+  "slug": "unakoti",
+  "file": "/images/destinations/unakoti.webp",
+  "alt": "Unakoti, Tripura",
+  "title": "Unakoti 3",
+  "author": "Barunghosh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unakoti_3.jpg"
+ },
+ "jampui-hills": {
+  "slug": "jampui-hills",
+  "file": "/images/destinations/jampui-hills.webp",
+  "alt": "Jampui Hills, Tripura",
+  "title": "Vanghmun, Jampui Hill",
+  "author": "PatraSaikat",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vanghmun,_Jampui_Hill.jpg"
+ },
+ "sri-vijaya-puram": {
+  "slug": "sri-vijaya-puram",
+  "file": "/images/destinations/sri-vijaya-puram.webp",
+  "alt": "Sri Vijaya Puram (Port Blair), Andaman & Nicobar Islands",
+  "title": "View from South Point, (Port Blair, India)",
+  "author": "(WT-en) Prateek4 at English Wikivoyage",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_South_Point,_(Port_Blair,_India).jpg"
+ },
+ "swaraj-dweep": {
+  "slug": "swaraj-dweep",
+  "file": "/images/destinations/swaraj-dweep.webp",
+  "alt": "Swaraj Dweep (Havelock Island), Andaman & Nicobar Islands",
+  "title": "Havelock, Andaman & Nicobar Islands",
+  "author": "Dr. K. Vedhagiri",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Havelock,_Andaman_%26_Nicobar_Islands.JPG"
+ },
+ "shaheed-dweep": {
+  "slug": "shaheed-dweep",
+  "file": "/images/destinations/shaheed-dweep.webp",
+  "alt": "Shaheed Dweep (Neil Island), Andaman & Nicobar Islands",
+  "title": "Keshet neal island india",
+  "author": "Dorhodor",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keshet_neal_island_india.jpg"
+ },
+ "radhanagar-beach": {
+  "slug": "radhanagar-beach",
+  "file": "/images/destinations/radhanagar-beach.webp",
+  "alt": "Radhanagar Beach, Andaman & Nicobar Islands",
+  "title": "Radha Nagar beach, Havelock Island, Andamn, India- Sun set view",
+  "author": "Harvinder Chandigarh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radha_Nagar_beach,_Havelock_Island,_Andamn,_India-_Sun_set_view.jpg"
+ },
+ "elephant-beach": {
+  "slug": "elephant-beach",
+  "file": "/images/destinations/elephant-beach.webp",
+  "alt": "Elephant Beach, Andaman & Nicobar Islands",
+  "title": "Elephant Rock and surf shed, Currumbin Beach, Queensland, Australia",
+  "author": "Jack Bain",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_Rock_and_surf_shed,_Currumbin_Beach,_Queensland,_Australia.jpg"
+ },
+ "cellular-jail": {
+  "slug": "cellular-jail",
+  "file": "/images/destinations/cellular-jail.webp",
+  "alt": "Cellular Jail, Andaman & Nicobar Islands",
+  "title": "Front View of Cellular Jail, Port Blair",
+  "author": "Jomesh",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_View_of_Cellular_Jail,_Port_Blair.JPG"
+ },
+ "baratang-island": {
+  "slug": "baratang-island",
+  "file": "/images/destinations/baratang-island.webp",
+  "alt": "Baratang Island, Andaman & Nicobar Islands",
+  "title": "Road Construction near Adazig village, Baratang, Andaman and Nicobar Islands (58982)",
+  "author": "PJeganathan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Road_Construction_near_Adazig_village,_Baratang,_Andaman_and_Nicobar_Islands_(58982).jpg"
+ },
+ "diglipur": {
+  "slug": "diglipur",
+  "file": "/images/destinations/diglipur.webp",
+  "alt": "Diglipur, Andaman & Nicobar Islands",
+  "title": "Ross and Smith island, Andaman Nicobar island",
+  "author": "Singhabhinav7",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ross_and_Smith_island,_Andaman_Nicobar_island.jpg"
+ },
+ "rangat": {
+  "slug": "rangat",
+  "file": "/images/destinations/rangat.webp",
+  "alt": "Rangat, Andaman & Nicobar Islands",
+  "title": "Anna Padippagam (Anna library) Tamil Sangam, Rangat (59847)",
+  "author": "PJeganathan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anna_Padippagam_(Anna_library)_Tamil_Sangam,_Rangat_(59847).jpg"
+ },
+ "mayabunder": {
+  "slug": "mayabunder",
+  "file": "/images/destinations/mayabunder.webp",
+  "alt": "Mayabunder, Andaman & Nicobar Islands",
+  "title": "Pembroke Bay Forest Nursery, Mayabunder, Andaman islands (55996)",
+  "author": "PJeganathan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pembroke_Bay_Forest_Nursery,_Mayabunder,_Andaman_islands_(55996).jpg"
+ },
+ "agatti": {
+  "slug": "agatti",
+  "file": "/images/destinations/agatti.webp",
+  "alt": "Agatti, Lakshadweep",
+  "title": "Agatti Airstrip",
+  "author": "Julio",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agatti_Airstrip.jpg"
+ },
+ "bangaram": {
+  "slug": "bangaram",
+  "file": "/images/destinations/bangaram.webp",
+  "alt": "Bangaram, Lakshadweep",
+  "title": "Sea off Bangaram island, Lakshadweep",
+  "author": "https://www.flickr.com/photos/binux/",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sea_off_Bangaram_island,_Lakshadweep.jpg"
+ },
+ "kavaratti": {
+  "slug": "kavaratti",
+  "file": "/images/destinations/kavaratti.webp",
+  "alt": "Kavaratti, Lakshadweep",
+  "title": "KAVARATTI MAIN ROAD",
+  "author": "Everywhereguy (talk)",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:KAVARATTI_MAIN_ROAD.jpg"
+ },
+ "minicoy": {
+  "slug": "minicoy",
+  "file": "/images/destinations/minicoy.webp",
+  "alt": "Minicoy, Lakshadweep",
+  "title": "Minicoy Island, Lakshadweep",
+  "author": "Anand.himani18",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minicoy_Island,_Lakshadweep.jpg"
+ },
+ "kadmat": {
+  "slug": "kadmat",
+  "file": "/images/destinations/kadmat.webp",
+  "alt": "Kadmat, Lakshadweep",
+  "title": "Waiting for the good season",
+  "author": "Salahpoomalika",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waiting_for_the_good_season.jpg"
+ },
+ "kalpeni": {
+  "slug": "kalpeni",
+  "file": "/images/destinations/kalpeni.webp",
+  "alt": "Kalpeni, Lakshadweep",
+  "title": "ISS002-E-7261 - View of Lakshadweep",
+  "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS002-E-7261_-_View_of_Lakshadweep.jpg"
+ },
+ "ramappa-temple": {
+  "slug": "ramappa-temple",
+  "file": "/images/destinations/ramappa-temple.webp",
+  "alt": "Ramappa Temple, Telangana",
+  "title": "Sculptures of Ramappa Temple in Palampet, Telangana 09",
+  "author": "Pinakpani",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sculptures_of_Ramappa_Temple_in_Palampet,_Telangana_09.jpg"
+ },
+ "mechuka": {
+  "slug": "mechuka",
+  "file": "/images/destinations/mechuka.webp",
+  "alt": "Mechuka, Arunachal Pradesh",
+  "title": "Mechuka overview 2",
+  "author": "Quentin Talon & Mario Geiger",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mechuka_overview_2.jpg"
+ },
+ "hero": {
+  "slug": "hero",
+  "file": "/images/destinations/hero.webp",
+  "alt": "Dal Lake, Srinagar, Jammu & Kashmir",
+  "title": "Dal Lake Hazratbal Srinagar",
+  "author": "Suhail Skindar Sofi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dal_Lake_Hazratbal_Srinagar.jpg"
+ },
+ "bhimashankar": {
+  "slug": "bhimashankar",
+  "file": "/images/destinations/bhimashankar.webp",
+  "alt": "Bhimashankar temple, Maharashtra",
+  "title": "Bhimashankar temple, Maharashtra",
+  "author": "ସୁରଥ କୁମାର ପାଢ଼ୀ",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhimashankar_temple,_Maharashtra.JPG"
+ },
+ "example-hotel-somnath": {
+  "slug": "example-hotel-somnath",
+  "file": "/images/examples/hotel-somnath.webp",
+  "alt": "Hotel room in Chandigarh",
+  "title": "In the room at last- it isn't as beautiful as it looks here (2)",
+  "author": "shankar s. from Poona (pune), India, India",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:In_the_room_at_last-_it_isn%27t_as_beautiful_as_it_looks_here_(44223907672).jpg"
+ },
+ "example-hotel-dwarka": {
+  "slug": "example-hotel-dwarka",
+  "file": "/images/examples/hotel-dwarka.webp",
+  "alt": "Double bed in an Indian hotel",
+  "title": "Hotel beds",
+  "author": "Sridhar Rao",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotel_beds.jpg"
+ },
+ "example-hotel-ujjain": {
+  "slug": "example-hotel-ujjain",
+  "file": "/images/examples/hotel-ujjain.webp",
+  "alt": "Hotel room in Gurgaon",
+  "title": "Hotel room in Gurgaon, India",
+  "author": "Sahil Dhiman",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotel_room_in_Gurgaon,_India.jpg"
+ },
+ "example-hotel-omkareshwar": {
+  "slug": "example-hotel-omkareshwar",
+  "file": "/images/examples/hotel-omkareshwar.webp",
+  "alt": "Guest room with two beds and sofas in India",
+  "title": "Deluxe room",
+  "author": "Prabhat12",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deluxe_room.jpg"
+ },
+ "example-hotel-srisailam": {
+  "slug": "example-hotel-srisailam",
+  "file": "/images/examples/hotel-srisailam.webp",
+  "alt": "Resort courtyard in Vikramgarh, Maharashtra",
+  "title": "Greenarth Resort Vikramgarh",
+  "author": "Greenarth",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greenarth_Resort_Vikramgarh.jpg"
+ },
+ "example-hotel-varanasi": {
+  "slug": "example-hotel-varanasi",
+  "file": "/images/examples/hotel-varanasi.webp",
+  "alt": "Twin room in a hotel in Thiruvananthapuram",
+  "title": "Prathibaheritage",
+  "author": "Pretheepkp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prathibaheritage.jpg"
+ },
+ "example-hotel-deoghar": {
+  "slug": "example-hotel-deoghar",
+  "file": "/images/examples/hotel-deoghar.webp",
+  "alt": "Simple guest room with two beds in India",
+  "title": "Economy room",
+  "author": "Prabhat12",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Economy_room.jpg"
+ },
+ "example-hotel-rameswaram": {
+  "slug": "example-hotel-rameswaram",
+  "file": "/images/examples/hotel-rameswaram.webp",
+  "alt": "Twin beds at a resort in Mahabalipuram",
+  "title": "Hotel room beds at GRT Temple Bay Resorts, Mahabalipuram",
+  "author": "tshrinivasan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotel_room_beds_at_GRT_Temple_Bay_Resorts,_Mahabalipuram.jpeg"
+ },
+ "example-hotel-nashik": {
+  "slug": "example-hotel-nashik",
+  "file": "/images/examples/hotel-nashik.webp",
+  "alt": "Resort garden in Vikramgarh, Maharashtra",
+  "title": "Greenarth Lakeview Resort Vikramgarh",
+  "author": "Greenarth",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greenarth_Lakeview_Resort_Vikramgarh.jpg"
+ },
+ "example-hotel-chhatrapati-sambhajinagar": {
+  "slug": "example-hotel-chhatrapati-sambhajinagar",
+  "file": "/images/examples/hotel-chhatrapati-sambhajinagar.webp",
+  "alt": "Hotel bedroom in Delhi",
+  "title": "Regency Suite King - Bedroom",
+  "author": "Paranjaygulati",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Regency_Suite_King_-_Bedroom.jpg"
+ },
+ "example-hotel-pune": {
+  "slug": "example-hotel-pune",
+  "file": "/images/examples/hotel-pune.webp",
+  "alt": "Hotel room with three beds in Chandigarh",
+  "title": "Chandigarh, India starred hotel room 01",
+  "author": "Fredericknoronha",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandigarh,_India_starred_hotel_room_01.jpg"
+ },
+ "example-hotel-haridwar": {
+  "slug": "example-hotel-haridwar",
+  "file": "/images/examples/hotel-haridwar.webp",
+  "alt": "Hotel veranda with flowers in Nainital",
+  "title": "Hotel Chevron Fairheavens, Nainital",
+  "author": "Slyronit",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotel_Chevron_Fairheavens,_Nainital.jpg"
+ },
+ "example-hotel-shirdi": {
+  "slug": "example-hotel-shirdi",
+  "file": "/images/examples/hotel-shirdi.webp",
+  "alt": "Hotel room in Delhi",
+  "title": "ROOM RESERVATION IN DELHI,INDIA - panoramio (3)",
+  "author": "sharmahouse",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:ROOM_RESERVATION_IN_DELHI,INDIA-9811067685_-_panoramio_(3).jpg"
+ },
+ "example-hotel-srinagar": {
+  "slug": "example-hotel-srinagar",
+  "file": "/images/examples/hotel-srinagar.webp",
+  "alt": "Wood-panelled hotel room in India",
+  "title": "Hotel in India IMG 1124 (2)",
+  "author": "Ashish Gupta from Noida, India",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotel_in_India_IMG_1124_(21426440982).jpg"
+ },
+ "example-hotel-jaipur": {
+  "slug": "example-hotel-jaipur",
+  "file": "/images/examples/hotel-jaipur.webp",
+  "alt": "Courtyard of a haveli hotel in Jaipur",
+  "title": "Courtyard of Samode Haveli, Jaipur",
+  "author": "Richard Moross from London",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Courtyard_of_Samode_Haveli,_Jaipur.jpg"
+ },
+ "example-hotel-munnar": {
+  "slug": "example-hotel-munnar",
+  "file": "/images/examples/hotel-munnar.webp",
+  "alt": "Twin hotel room in Kochi",
+  "title": "The Crowne Plaza Room Interiors - WikiConference India 2026 - Kochi 2026-09-03 4050",
+  "author": "Gangulybiswarup",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Crowne_Plaza_Room_Interiors_-_WikiConference_India_2026_-_Kochi_2026-09-03_20260903134050.jpg"
+ },
+ "example-hotel-manali": {
+  "slug": "example-hotel-manali",
+  "file": "/images/examples/hotel-manali.webp",
+  "alt": "Homestay cottages in Simsa, near Manali",
+  "title": "Cottages Simsa Manali Himachal May24 A7CR 00116",
+  "author": "Timothy A. Gonsalves",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cottages_Simsa_Manali_Himachal_May24_A7CR_00116.jpg"
+ },
+ "example-hotel-udaipur": {
+  "slug": "example-hotel-udaipur",
+  "file": "/images/examples/hotel-udaipur.webp",
+  "alt": "Hotel room in Bundi, Rajasthan",
+  "title": "My Bundi hotel room ()",
+  "author": "Justin Morgan from Richmond, Virginia, USA",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:My_Bundi_hotel_room_(4179500275).jpg"
+ },
+ "example-vehicle-sedan": {
+  "slug": "example-vehicle-sedan",
+  "file": "/images/examples/vehicle-sedan.webp",
+  "alt": "Silver Maruti Suzuki Dzire",
+  "title": "Maruti Suzuki Dzire VXi VVT - Subcompact Car - Kolkata 2018-01-17 7574",
+  "author": "Biswarup Ganguly",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_Dzire_VXi_VVT_-_Subcompact_Car_-_Kolkata_2018-01-17_7574.JPG"
+ },
+ "example-vehicle-suv": {
+  "slug": "example-vehicle-suv",
+  "file": "/images/examples/vehicle-suv.webp",
+  "alt": "White Toyota Innova Crysta",
+  "title": "Toyota Innova Crysta 2.4 Z front right",
+  "author": "Premnath Kudva",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Innova_Crysta_2.4_Z_front_right.jpg"
+ },
+ "example-vehicle-tempo-traveller": {
+  "slug": "example-vehicle-tempo-traveller",
+  "file": "/images/examples/vehicle-tempo-traveller.webp",
+  "alt": "White Force Traveller on the Leh to Manali road",
+  "title": "Force Traveller, Leh-Manali Highway",
+  "author": "Yann Forget",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Force_Traveller,_Leh-Manali_Highway.jpg"
+ },
+ "example-vehicle-mini-coach": {
+  "slug": "example-vehicle-mini-coach",
+  "file": "/images/examples/vehicle-mini-coach.webp",
+  "alt": "Blue and white SML minibus",
+  "title": "Truck 6",
+  "author": "Gausanchennai",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Truck_6.jpg"
+ }
+}
