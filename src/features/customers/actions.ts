@@ -10,6 +10,7 @@ import { enqueueCrm } from "@/lib/crm";
 import { db } from "@/lib/db";
 import { formError, invalid, safeNext, type FormResult } from "@/lib/form";
 import { safeEqual } from "@/lib/payments/signature";
+import { PREVIEW } from "@/lib/preview";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { email, fullName, phone } from "@/lib/validation/common";
 
@@ -24,6 +25,7 @@ async function mergeWishlist(userId: string, raw: unknown) {
 }
 
 export async function login(form: FormData): Promise<FormResult> {
+  if (PREVIEW) return formError("Accounts are not available on this preview website yet.");
   const parsed = z.object({ email, password: z.string().min(1, "Enter your password").max(128) }).safeParse(entries(form));
   if (!parsed.success) return invalid(parsed.error);
   const { email: address, password: secret } = parsed.data;
@@ -43,6 +45,7 @@ export async function login(form: FormData): Promise<FormResult> {
 }
 
 export async function register(form: FormData): Promise<FormResult> {
+  if (PREVIEW) return formError("Accounts are not available on this preview website yet.");
   const parsed = z.object({ name: fullName, email, phone, password }).safeParse(entries(form));
   if (!parsed.success) return invalid(parsed.error);
   if (!(await rateLimit("register", await clientIp(), 5, 3600))) return formError("Too many accounts were created from this connection. Please try again later.");

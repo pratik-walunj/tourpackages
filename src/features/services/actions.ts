@@ -8,6 +8,7 @@ import { enqueueCrm, processCrmOutbox } from "@/lib/crm";
 import { db } from "@/lib/db";
 import type { Prisma } from "@/generated/prisma/client";
 import { fieldErrors } from "@/lib/form";
+import { PREVIEW, PREVIEW_MESSAGE } from "@/lib/preview";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { accessToken, reference } from "@/lib/reference";
 import { getSettings } from "@/lib/settings";
@@ -52,6 +53,7 @@ const limited = async () => !(await rateLimit("booking", await clientIp(), 10, 3
 const BUSY = "Too many booking attempts. Please try again later or contact us.";
 
 export async function requestHotel(input: HotelBookingInput): Promise<ServiceResult> {
+  if (PREVIEW) return { ok: false, message: PREVIEW_MESSAGE };
   const parsed = hotelBooking.safeParse(input);
   if (!parsed.success) return invalid(parsed.error);
   const d = parsed.data;
@@ -71,6 +73,7 @@ export async function requestHotel(input: HotelBookingInput): Promise<ServiceRes
 }
 
 export async function requestVehicle(input: VehicleBookingInput): Promise<ServiceResult> {
+  if (PREVIEW) return { ok: false, message: PREVIEW_MESSAGE };
   const parsed = vehicleBooking.safeParse(input);
   if (!parsed.success) return invalid(parsed.error);
   const d = parsed.data;

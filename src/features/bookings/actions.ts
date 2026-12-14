@@ -5,6 +5,7 @@ import { getUser } from "@/lib/auth/session";
 import { enqueueCrm, processCrmOutbox } from "@/lib/crm";
 import { db } from "@/lib/db";
 import { paymentProvider } from "@/lib/payments";
+import { PREVIEW, PREVIEW_MESSAGE } from "@/lib/preview";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { accessToken, reference } from "@/lib/reference";
 import { getSettings } from "@/lib/settings";
@@ -19,6 +20,7 @@ export type BookingResult = { ok: true; url: string; reference: string; mode: "R
 class Rejected extends Error {}
 
 export async function createBooking(input: BookingInput): Promise<BookingResult> {
+  if (PREVIEW) return { ok: false, message: PREVIEW_MESSAGE };
   const parsed = bookingInput.safeParse(input);
   if (!parsed.success) return { ok: false, message: parsed.error.issues[0].message, fields: Object.fromEntries(parsed.error.issues.map((i) => [i.path.join("."), i.message])) };
   const d = parsed.data;

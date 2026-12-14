@@ -16,9 +16,20 @@ The site needs Node.js 22 or newer, PostgreSQL 15 or newer, HTTPS, and a persist
 
 For later releases, run steps 2, 3, 5 and 6.
 
-## Vercel
+## Vercel, website only
 
-The build reads the database, so the database must exist, hold the tables and be connected before the first deployment.
+With no `DATABASE_URL`, a production build runs in preview mode. No settings are needed: push the code and deploy.
+
+- Pages, search, filters and PDFs work from `prisma/preview.tar.gz`, a read-only copy of the starting content. It holds no accounts, customers or bookings.
+- Enquiries, bookings, sign-in and Admin are closed. Forms say that nothing was sent or saved.
+- Search engines are blocked unless `SITE_INDEXABLE` is `true`. Leave it unset.
+- After changing the starting content or the database schema, run `npm run preview:data` and commit the file.
+
+To switch to the full site, follow the next section. Adding `DATABASE_URL` and redeploying turns preview mode off.
+
+## Vercel, full site
+
+The build reads the database, so the database must hold the tables before `DATABASE_URL` is added and the site is redeployed.
 
 1. In the Vercel project, open **Storage**, create a Postgres database (for example Neon) and connect it to the project. Check that `DATABASE_URL` now appears under **Settings > Environment Variables**.
 2. Add the other variables below. Set `PAYMENTS_PROVIDER` to `none` until Razorpay is ready. Leave out `UPLOAD_DIR`, `SEED_ADMIN_EMAIL` and `SEED_ADMIN_PASSWORD`.

@@ -4,6 +4,7 @@ import { after } from "next/server";
 import { getUser } from "@/lib/auth/session";
 import { enqueueCrm, processCrmOutbox } from "@/lib/crm";
 import { db } from "@/lib/db";
+import { PREVIEW, PREVIEW_MESSAGE } from "@/lib/preview";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { reference } from "@/lib/reference";
 import { enquiryInput, type EnquiryInput } from "@/lib/validation/enquiry";
@@ -11,6 +12,7 @@ import { enquiryInput, type EnquiryInput } from "@/lib/validation/enquiry";
 export type EnquiryResult = { ok: true; reference: string; repeated: boolean } | { ok: false; message: string; fields?: Record<string, string> };
 
 export async function submitEnquiry(input: EnquiryInput): Promise<EnquiryResult> {
+  if (PREVIEW) return { ok: false, message: PREVIEW_MESSAGE };
   const parsed = enquiryInput.safeParse(input);
   if (!parsed.success) {
     // For a union, report the errors of the branch that matches the submitted type.

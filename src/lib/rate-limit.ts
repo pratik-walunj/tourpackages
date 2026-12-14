@@ -2,9 +2,11 @@ import "server-only";
 import { createHash } from "node:crypto";
 import { headers } from "next/headers";
 import { db } from "@/lib/db";
+import { PREVIEW } from "@/lib/preview";
 
 /** Fixed-window limiter stored in PostgreSQL, so it works across several app instances. */
 export async function rateLimit(name: string, id: string, limit: number, windowSeconds: number): Promise<boolean> {
+  if (PREVIEW) return true; // nothing can be stored, and no form is accepted
   const key = createHash("sha256").update(`${name}:${id}`).digest("hex");
   const rows = await db.$queryRaw<{ count: number }[]>`
     INSERT INTO "RateLimit" ("key", "count", "expiresAt") VALUES (${key}, 1, timezone('utc', now()) + make_interval(secs => ${windowSeconds}))

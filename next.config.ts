@@ -17,7 +17,13 @@ const csp = [
   "frame-ancestors 'none'",
 ].join("; ");
 
+// Vercel gives the project's address. An address set by hand wins.
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "");
+
 const nextConfig: NextConfig = {
+  env: { NEXT_PUBLIC_SITE_URL: siteUrl },
+  // Files read at run time by preview mode (src/lib/preview.ts)
+  outputFileTracingIncludes: { "/**": ["./prisma/preview.tar.gz", "./node_modules/@electric-sql/pglite/dist/*.{wasm,data}"] },
   // Cache Components is off on purpose: SEO routes must return real 404/308 status codes,
   // which a pre-sent streaming shell cannot do. See PROJECT_ARCHITECTURE.md.
   distDir: process.env.NEXT_DIST_DIR || ".next", // a second folder lets browser tests build beside the dev server
@@ -28,7 +34,7 @@ const nextConfig: NextConfig = {
     deviceSizes: [360, 480, 640, 828, 1080, 1280, 1920],
     minimumCacheTTL: 2678400,
   },
-  serverExternalPackages: ["@react-pdf/renderer", "pg", "sharp"],
+  serverExternalPackages: ["@react-pdf/renderer", "pg", "sharp", "@electric-sql/pglite", "pglite-prisma-adapter"],
   experimental: { serverActions: { bodySizeLimit: "9mb" } }, // admin image uploads
   turbopack: {
     rules: { "*.css": { loaders: ["@tailwindcss/turbopack"], as: "*.css" } },
