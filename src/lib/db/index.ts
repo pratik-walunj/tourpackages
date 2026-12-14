@@ -5,7 +5,7 @@ import { PrismaClient } from "@/generated/prisma/client";
 const globalForDb = globalThis as unknown as { db?: PrismaClient };
 
 function create() {
-  if (!process.env.DATABASE_URL) throw new Error("DATABASE_URL is not set. Copy .env.example to .env");
+  if (!process.env.DATABASE_URL) throw new Error("DATABASE_URL is not set. On your computer, copy .env.example to .env. On a host such as Vercel, add it to the project's environment variables and deploy again (see docs/DEPLOYMENT.md).");
   return new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL, max: Number(process.env.DATABASE_POOL_MAX ?? 10) }) });
 }
 

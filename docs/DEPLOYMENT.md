@@ -16,6 +16,28 @@ The site needs Node.js 22 or newer, PostgreSQL 15 or newer, HTTPS, and a persist
 
 For later releases, run steps 2, 3, 5 and 6.
 
+## Vercel
+
+The build reads the database, so the database must exist, hold the tables and be connected before the first deployment.
+
+1. In the Vercel project, open **Storage**, create a Postgres database (for example Neon) and connect it to the project. Check that `DATABASE_URL` now appears under **Settings > Environment Variables**.
+2. Add the other variables below. Set `PAYMENTS_PROVIDER` to `none` until Razorpay is ready. Leave out `UPLOAD_DIR`, `SEED_ADMIN_EMAIL` and `SEED_ADMIN_PASSWORD`.
+3. On your computer, in PowerShell, load the tables and starting content. Use the database's direct (not pooled) address:
+   ```powershell
+   $env:DATABASE_URL="paste-the-direct-address-here"
+   npm run db:deploy
+   npm run db:seed
+   Remove-Item Env:DATABASE_URL
+   ```
+   The first staff account uses `SEED_ADMIN_EMAIL` and `SEED_ADMIN_PASSWORD` from your `.env`. Choose a strong password first.
+4. Redeploy. After later schema changes, run `npm run db:deploy` the same way before deploying.
+
+Limits on Vercel:
+
+- **Uploads in Admin > Media do not work**, because Vercel has no permanent disk. A cloud storage driver is needed in `src/lib/storage.ts`. Images in `public/` work.
+- The cron route needs a call every five minutes. Vercel's free plan runs cron jobs only once a day, so use an outside scheduler or a paid plan.
+- Put the database and the Vercel functions in the same region, close to your customers.
+
 ## Environment
 
 | Variable | Production value |

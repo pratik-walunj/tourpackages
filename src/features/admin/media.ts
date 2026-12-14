@@ -50,7 +50,7 @@ export async function deleteMedia(id: string): Promise<FormResult> {
   const m = await db.mediaAsset.findUnique({ where: { id } });
   if (!m?.url.startsWith("/media/")) return formError("Only uploaded images can be deleted here.");
   const image = { where: { image: m.url } };
-  const uses = await Promise.all([db.state.count(image), db.destination.count(image), db.tourCategory.count(image), db.blogPost.count(image), db.tourPackage.count({ where: { OR: [{ image: m.url }, { gallery: { has: m.url } }] } }), db.siteSetting.count({ where: { value: m.url } })]);
+  const uses = await Promise.all([db.state.count(image), db.destination.count(image), db.tourCategory.count(image), db.blogPost.count(image), db.hotel.count(image), db.vehicle.count(image), db.tourPackage.count({ where: { OR: [{ image: m.url }, { gallery: { has: m.url } }] } }), db.siteSetting.count({ where: { value: m.url } })]);
   if (uses.some(Boolean)) return formError("This image is used on the website. Replace it there first.");
   await db.$transaction([db.mediaAsset.delete({ where: { id } }), db.auditLog.create({ data: { userId: user.id, action: "media.delete", entity: "MediaAsset", entityId: id, summary: m.url } })]);
   await storage().remove(m.url.slice("/media/".length));
